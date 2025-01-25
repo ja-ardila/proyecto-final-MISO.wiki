@@ -6,7 +6,7 @@
 
 ### Tablero de Actividades
 
-[Actividades](https://uniandes-team-qxwnfgzj.atlassian.net/jira/software/c/projects/PFM/boards/2)
+[Actividades](https://uniandes-team-qxwnfgzj.atlassian.net/issues/PFM-47?jql=issueKey%20IN%20%28PFM-6%2C%20PFM-7%2C%20PFM-8%2C%20PFM-9%2C%20PFM-10%2C%20PFM-11%2C%20PFM-47%29%20AND%20type%20%3D%20Activity)
 
 ### Épicas y Features
 
