@@ -14,4 +14,4 @@
 
 ### Video con evidencias
 
-[Video VoiceThread] (https://uniandes.voicethread.com/myvoice/thread/29792928/168416796)
+[Video VoiceThread](https://uniandes.voicethread.com/myvoice/thread/29792928/168416796)
