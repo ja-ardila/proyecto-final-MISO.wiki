@@ -68,7 +68,7 @@
 - El sistema debe permitir la integración del módulo de compras con los módulos de inventario y ventas en **menos de 2 segundos**.
 - La modificación de reglas tributarias y comerciales debe realizarse en **menos de 10 horas/hombre**.
 - La información del inventario debe actualizarse en tiempo real con cada nuevo pedido o ajuste de stock.
-- El algoritmo de cálculo para la optimización de compras debe poder ser modificado, actualizado o mejorado en menos de 30 horas/hombre.
+- El algoritmo de cálculo para la optimización de compras debe poder ser modificado, actualizado o mejorado en **menos de 30 horas/hombre**.
 
 ### **4.3 Confidencialidad**
 - Los datos de clientes y proveedores deben estar cifrados en reposo y en tránsito.
@@ -89,4 +89,4 @@
 - El tiempo de registro de un cliente debe ser menor a **1 segundo**.
 - La consulta de pedidos debe ejecutarse en menos de **2 segundos**.
 - El cálculo de rutas de entrega debe completarse en **menos de 5 segundos**.
-- El algoritmo de cálculo para la optimización de compras debe generar su resultado en menos de 4 segundos.
+- El algoritmo de cálculo para la optimización de compras debe generar su resultado en **menos de 4 segundos**.
