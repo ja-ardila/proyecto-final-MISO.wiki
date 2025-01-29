@@ -41,7 +41,7 @@
 
 ## **3. Restricciones de Tecnología**
 1. **Integración con sistemas existentes:**  
-   - El sistema debe integrarse con los módulos de inventario, compras y ventas actuales.  
+   - El sistema debe integrar los módulos de inventario, compras y ventas.  
 2. **Disponibilidad y rendimiento:**  
    - **Disponibilidad 99.9%**  
    - Respuesta de consultas en menos de **2 segundos**.  
