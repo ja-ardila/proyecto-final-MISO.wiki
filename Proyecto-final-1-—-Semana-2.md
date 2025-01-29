@@ -53,8 +53,8 @@
    - **Backend:** Python (Flask)
    - **Base de datos:** PostgreSQL
    - **Frontend web:** Angular
-   - **Aplicación móvil:** 
-   - **Infraestructura:** Google Cloud o AWS
+   - **Aplicación móvil:** Kotlin y Java
+   - **Infraestructura:** Google Cloud
 
 ---
 
