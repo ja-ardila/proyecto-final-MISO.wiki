@@ -28,7 +28,7 @@
 1. **Tiempo de entrega del prototipo:**  
    - **16 semanas** para diseñar y desarrollar una versión funcional del sistema.  
 2. **Capacidad del equipo:**  
-   - **Máximo 4 personas en arquitectura** durante las primeras 8 semanas.  
+   - **Máximo 4 personas en planeación, diseño y arquitectura** durante las primeras 8 semanas.  
    - **Máximo 4 personas en desarrollo** durante las siguientes 8 semanas.  
 3. **Presupuesto limitado:**  
    - Se debe priorizar funcionalidades esenciales para el prototipo.  
