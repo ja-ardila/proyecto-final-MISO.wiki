@@ -59,33 +59,65 @@
 ---
 
 ## **4. Requisitos de Calidad**
-### **4.1 Seguridad**
-- Todas las transacciones deben estar cifradas con **TLS 1.2 o superior** para proteger la información del negocio.
-- Implementación de **OAuth 2.0** para la autenticación y autorización de usuarios.
-- Los accesos al sistema deben ser registrados en logs auditables con un tiempo de retención de **6 meses**.
 
-### **4.2 Integración**
+### **4.1 Atributos de Calidad**
+
+Atributo | Descripción
+---|---
+Seguridad|Es la capacidad del sistema para resistir ataques, prevenir accesos no autorizados y proteger la integridad de los datos y operaciones. 
+Integración|Es la capacidad del sistema para interactuar con otros sistemas internos o externos de manera fluida y eficiente.
+Confidencialidad|Garantiza que solo las personas o sistemas autorizados puedan acceder a información sensible.
+Disponibilidad|Es la capacidad del sistema para estar operativo y accesible cuando los usuarios lo necesitan, minimizando tiempos de inactividad y asegurando la continuidad del servicio.
+Escalabilidad|Es la capacidad del sistema para manejar un aumento en la carga de trabajo sin degradar el rendimiento.
+Latencia|Es el tiempo que tarda el sistema en responder a una solicitud del usuario.
+
+### **4.2 Escenarios de Calidad**
+
+#### ***4.2.1 Seguridad***
+
+ID | Seguridad #001 | Versión | V.1
+-- | -- | -- | --
+Fuente | Estímulo | Artefacto | Ambiente
+Usuario de aplicación web o móvil | Se realiza una transacción en el sistema | Sistema | Operación normal
+Respuesta | Medida de la respuesta
+La transacción deben estar cifradas con **TLS 1.2 o superior**  | El 100% de las transacciones
+
+ID | Seguridad #002 | Versión | V.1
+-- | -- | -- | --
+Fuente | Estímulo | Artefacto | Ambiente
+Usuario de aplicación web o móvil | Se realiza ingreso al sistema | Sistema | Operación normal
+Respuesta | Medida de la respuesta
+Se debe utilizar **OAuth 2.0** para la autenticación y autorización de usuarios | El 100% de los ingresos y peticiones
+
+ID | Seguridad #003 | Versión | V.1
+-- | -- | -- | --
+Fuente | Estímulo | Artefacto | Ambiente
+Usuario de aplicación web o móvil | Se realiza ingreso y/o operaciones en el sistema | Sistema | Operación normal
+Respuesta | Medida de la respuesta
+Se debe registrar log de auditoría | El 100% de los ingresos y peticiones
+
+### **4.2.2 Integración**
 - El sistema debe permitir la integración del módulo de compras con los módulos de inventario y ventas en **menos de 2 segundos**.
 - La modificación de reglas tributarias y comerciales debe realizarse en **menos de 10 horas/hombre**.
 - La información del inventario debe actualizarse en tiempo real con cada nuevo pedido o ajuste de stock.
 - El algoritmo de cálculo para la optimización de compras debe poder ser modificado, actualizado o mejorado en **menos de 30 horas/hombre**.
 
-### **4.3 Confidencialidad**
+### **4.2.3 Confidencialidad**
 - Los datos de clientes y proveedores deben estar cifrados en reposo y en tránsito.
 - Solo usuarios con permisos específicos podrán acceder a información sensible.
 - Implementación de enmascaramiento de datos en consultas que contengan información sensible.
 
-### **4.4 Disponibilidad**
+### **4.2.4 Disponibilidad**
 - El sistema debe estar disponible **99.9% del tiempo (7x24x365)**.
 - La infraestructura debe contar con redundancia para evitar caídas del servicio.
 - Se deben implementar mecanismos de recuperación ante fallos con un **RTO (Recovery Time Objective) menor a 5 minutos**.
 
-### **4.5 Escalabilidad**
+### **4.2.5 Escalabilidad**
 - El sistema debe manejar **mínimo 100 pedidos por minuto** y escalar hasta **400 pedidos por minuto en picos de demanda**.
 - Debe soportar un incremento del **30% en el número de usuarios simultáneos** sin afectar el rendimiento.
 - La arquitectura debe permitir agregar instancias de servidores dinámicamente según la demanda.
 
-### **4.6 Latencia**
+### **4.2.6 Latencia**
 - El tiempo de registro de un cliente debe ser menor a **1 segundo**.
 - La consulta de pedidos debe ejecutarse en menos de **2 segundos**.
 - El cálculo de rutas de entrega debe completarse en **menos de 5 segundos**.
