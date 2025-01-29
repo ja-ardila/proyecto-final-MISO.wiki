@@ -132,24 +132,24 @@ El sistema procesa y almacena la información del cliente correctamente  | En me
 ID | Latencia #002 | Versión | V.1
 -- | -- | -- | --
 Fuente | Estímulo | Artefacto | Ambiente
-Usuario de aplicación web o móvil | Se realiza una transacción en el sistema | Sistema | Operación normal
+Un usuario final | Se realiza la consulta de pedidos en la plataforma | Sistema | Operación normal
 Respuesta | Medida de la respuesta
-La transacción deben estar cifradas con **TLS 1.2 o superior**  | El 100% de las transacciones
+LEl sistema recupera y muestra la información de los pedidos correctamente | El tiempo de respuesta no debe superar 2 segundos
 
 - El cálculo de rutas de entrega debe completarse en **menos de 5 segundos**.
 
 ID | Latencia #003 | Versión | V.1
 -- | -- | -- | --
 Fuente | Estímulo | Artefacto | Ambiente
-Usuario de aplicación web o móvil | Se realiza una transacción en el sistema | Sistema | Operación normal
+Encargados de logística | Se solicita el cálculo de la mejor ruta de entrega para un pedido | Sistema | Operación normal
 Respuesta | Medida de la respuesta
-La transacción deben estar cifradas con **TLS 1.2 o superior**  | El 100% de las transacciones
+El sistema procesa la solicitud y devuelve la mejor ruta de entrega | El cálculo debe completarse en menos de **5 segundos**
 
 - El algoritmo de cálculo para la optimización de compras debe generar su resultado en **menos de 4 segundos**.
 
 ID | Latencia #004 | Versión | V.1
 -- | -- | -- | --
 Fuente | Estímulo | Artefacto | Ambiente
-Usuario de aplicación web o móvil | Se realiza una transacción en el sistema | Sistema | Operación normal
+Área de compras | Se solicita el cálculo para optimizar las compras de productos | Sistema | Operación normal
 Respuesta | Medida de la respuesta
-La transacción deben estar cifradas con **TLS 1.2 o superior**  | El 100% de las transacciones
+El sistema procesa la solicitud y genera el plan de compra óptimo | El cálculo debe completarse en menos de **4 segundos**
