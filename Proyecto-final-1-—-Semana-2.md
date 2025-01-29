@@ -65,7 +65,7 @@
 - Los accesos al sistema deben ser registrados en logs auditables con un tiempo de retención de **6 meses**.
 
 ### **4.2 Integración**
-- El sistema debe permitir la integración con módulos existentes de inventario y ventas en **menos de 2 segundos**.
+- El sistema debe permitir la integración del módulo de compras con los módulos de inventario y ventas en **menos de 2 segundos**.
 - La modificación de reglas tributarias y comerciales debe realizarse en **menos de 10 horas/hombre**.
 - La información del inventario debe actualizarse en tiempo real con cada nuevo pedido o ajuste de stock.
 
