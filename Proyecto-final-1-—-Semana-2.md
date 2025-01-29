@@ -96,29 +96,60 @@ Usuario de aplicación web o móvil | Se realiza ingreso y/o operaciones en el s
 Respuesta | Medida de la respuesta
 Se debe registrar log de auditoría | El 100% de los ingresos y peticiones
 
-### **4.2.2 Integración**
+#### **4.2.2 Integración**
 - El sistema debe permitir la integración del módulo de compras con los módulos de inventario y ventas en **menos de 2 segundos**.
 - La modificación de reglas tributarias y comerciales debe realizarse en **menos de 10 horas/hombre**.
 - La información del inventario debe actualizarse en tiempo real con cada nuevo pedido o ajuste de stock.
 - El algoritmo de cálculo para la optimización de compras debe poder ser modificado, actualizado o mejorado en **menos de 30 horas/hombre**.
 
-### **4.2.3 Confidencialidad**
+#### **4.2.3 Confidencialidad**
 - Los datos de clientes y proveedores deben estar cifrados en reposo y en tránsito.
 - Solo usuarios con permisos específicos podrán acceder a información sensible.
 - Implementación de enmascaramiento de datos en consultas que contengan información sensible.
 
-### **4.2.4 Disponibilidad**
+#### **4.2.4 Disponibilidad**
 - El sistema debe estar disponible **99.9% del tiempo (7x24x365)**.
 - La infraestructura debe contar con redundancia para evitar caídas del servicio.
 - Se deben implementar mecanismos de recuperación ante fallos con un **RTO (Recovery Time Objective) menor a 5 minutos**.
 
-### **4.2.5 Escalabilidad**
+#### **4.2.5 Escalabilidad**
 - El sistema debe manejar **mínimo 100 pedidos por minuto** y escalar hasta **400 pedidos por minuto en picos de demanda**.
 - Debe soportar un incremento del **30% en el número de usuarios simultáneos** sin afectar el rendimiento.
 - La arquitectura debe permitir agregar instancias de servidores dinámicamente según la demanda.
 
-### **4.2.6 Latencia**
+#### **4.2.6 Latencia**
 - El tiempo de registro de un cliente debe ser menor a **1 segundo**.
+
+ID | Latencia #001 | Versión | V.1
+-- | -- | -- | --
+Fuente | Estímulo | Artefacto | Ambiente
+Un usuario final | Se realiza registro de un nuevo cliente | Sistema | Operación normal
+Respuesta | Medida de la respuesta
+El sistema procesa y almacena la información del cliente correctamente  | En menos de **1 segundo**.
+
 - La consulta de pedidos debe ejecutarse en menos de **2 segundos**.
+
+ID | Latencia #002 | Versión | V.1
+-- | -- | -- | --
+Fuente | Estímulo | Artefacto | Ambiente
+Usuario de aplicación web o móvil | Se realiza una transacción en el sistema | Sistema | Operación normal
+Respuesta | Medida de la respuesta
+La transacción deben estar cifradas con **TLS 1.2 o superior**  | El 100% de las transacciones
+
 - El cálculo de rutas de entrega debe completarse en **menos de 5 segundos**.
+
+ID | Latencia #003 | Versión | V.1
+-- | -- | -- | --
+Fuente | Estímulo | Artefacto | Ambiente
+Usuario de aplicación web o móvil | Se realiza una transacción en el sistema | Sistema | Operación normal
+Respuesta | Medida de la respuesta
+La transacción deben estar cifradas con **TLS 1.2 o superior**  | El 100% de las transacciones
+
 - El algoritmo de cálculo para la optimización de compras debe generar su resultado en **menos de 4 segundos**.
+
+ID | Latencia #004 | Versión | V.1
+-- | -- | -- | --
+Fuente | Estímulo | Artefacto | Ambiente
+Usuario de aplicación web o móvil | Se realiza una transacción en el sistema | Sistema | Operación normal
+Respuesta | Medida de la respuesta
+La transacción deben estar cifradas con **TLS 1.2 o superior**  | El 100% de las transacciones
