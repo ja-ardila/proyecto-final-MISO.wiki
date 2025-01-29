@@ -49,30 +49,42 @@
    - Autenticación mediante **OAuth 2.0** y cifrado de datos sensibles.  
 4. **Escalabilidad:**  
    - La arquitectura debe permitir la escalabilidad horizontal para manejar carga variable.  
-5. **Tecnologías definidas:**  
-   - **Backend:** Node.js o Python (Flask/Django)  
-   - **Base de datos:** PostgreSQL o MongoDB  
-   - **Frontend web:** Angular o React  
-   - **Aplicación móvil:** Flutter o React Native  
-   - **Infraestructura:** Google Cloud o AWS  
+5. **Tecnologías definidas:**
+   - **Backend:** Python (Flask)
+   - **Base de datos:** PostgreSQL
+   - **Frontend web:** Angular
+   - **Aplicación móvil:** 
+   - **Infraestructura:** Google Cloud o AWS
 
 ---
 
 ## **4. Requisitos de Calidad**
-### **4.1 Disponibilidad**
-- El sistema debe estar disponible **99.9% del tiempo (7x24x365).**  
+### **4.1 Seguridad**
+- Todas las transacciones deben estar cifradas con **TLS 1.2 o superior** para proteger la información del negocio.
+- Implementación de **OAuth 2.0** para la autenticación y autorización de usuarios.
+- Los accesos al sistema deben ser registrados en logs auditables con un tiempo de retención de **6 meses**.
 
-### **4.2 Tiempo de Respuesta**
-- **Registro de cliente menor a 1 segundo.**  
-- **Consulta de pedidos menor a 2 segundos.**  
-- **Cálculo de rutas de entrega en menos de 5 segundos.**  
+### **4.2 Integración**
+- El sistema debe permitir la integración con módulos existentes de inventario y ventas en **menos de 2 segundos**.
+- La modificación de reglas tributarias y comerciales debe realizarse en **menos de 10 horas/hombre**.
+- La información del inventario debe actualizarse en tiempo real con cada nuevo pedido o ajuste de stock.
 
-### **4.3 Seguridad**
-- Todas las transacciones deben estar cifradas con **TLS 1.2 o superior.**  
-- El acceso debe ser controlado con **OAuth 2.0.**  
+### **4.3 Confidencialidad**
+- Los datos de clientes y proveedores deben estar cifrados en reposo y en tránsito.
+- Solo usuarios con permisos específicos podrán acceder a información sensible.
+- Implementación de enmascaramiento de datos en consultas que contengan información sensible.
 
-### **4.4 Escalabilidad**
-- El sistema debe manejar **mínimo 100 pedidos por minuto** y escalar hasta **400 pedidos por minuto en picos de demanda.**  
+### **4.4 Disponibilidad**
+- El sistema debe estar disponible **99.9% del tiempo (7x24x365)**.
+- La infraestructura debe contar con redundancia para evitar caídas del servicio.
+- Se deben implementar mecanismos de recuperación ante fallos con un **RTO (Recovery Time Objective) menor a 5 minutos**.
 
-### **4.5 Integración y Mantenibilidad**
-- El sistema debe permitir modificaciones en reglas tributarias en **menos de 10 horas/hombre.**  
+### **4.5 Escalabilidad**
+- El sistema debe manejar **mínimo 100 pedidos por minuto** y escalar hasta **400 pedidos por minuto en picos de demanda**.
+- Debe soportar un incremento del **30% en el número de usuarios simultáneos** sin afectar el rendimiento.
+- La arquitectura debe permitir agregar instancias de servidores dinámicamente según la demanda.
+
+### **4.6 Latencia**
+- El tiempo de registro de un cliente debe ser menor a **1 segundo**.
+- La consulta de pedidos debe ejecutarse en menos de **2 segundos**.
+- El cálculo de rutas de entrega debe completarse en **menos de 5 segundos**.
