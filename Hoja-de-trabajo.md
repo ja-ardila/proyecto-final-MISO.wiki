@@ -40,8 +40,13 @@ Cómo puede afectar la arquitectura | El sistema debe incluir un módulo de gest
 - Reducir en un **15% los costos de transporte** optimizando la distribución de productos.  
 
 ### **1.5 Mejorar la experiencia del cliente**
-- Proveer una app móvil para clientes que permita la consulta y gestión de pedidos de forma autónoma.  
-- Asegurar que **el tiempo de registro de un cliente sea menor a 1 segundo** y la consulta de pedidos menor a 2 segundos.  
+- Proveer una app móvil para clientes que permita la consulta y gestión de pedidos de forma autónoma.
+
+Descripción | Asegurar que **el tiempo de registro de un cliente sea menor a 1 segundo** y la consulta de pedidos menor a 2 segundos.
+---|---
+Tiempo de cumplimiento | Apenas se entregue el proyecto (16 semanas)
+Mejora esperada del negocio | Queremos aumentar la satisfacción de los clientes frente a la empresa CCP, para esto debemos tener en cuenta que su tiempo es muy valioso y por esto mismo **el tiempo de registro de un cliente debe ser menor a 1 segundo** y **el tiempo de consulta de un pedido debe ser menor a 2 segundos**. La satisfacción de los clientes se verá reflejada en más ventas para CCP.
+Cómo puede afectar la arquitectura | El sistema debe adaptarse a situaciones de alta demanda de clientes y debe tener la capacidad suficiente para poder cumplir con los tiempos demandados.
 
 ---
 
