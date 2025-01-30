@@ -1,14 +1,25 @@
 # **Semana 2**
 ## Hoja de trabajo con objetivos, restricciones y requisitos de calidad
 
+
 ## **1. Objetivos**
 ### **1.1 Optimización del proceso de compras**
 - Implementar un módulo de compras que permita gestionar proveedores, productos y pedidos de manera eficiente.  
-- Reducir en un **10% los costos por errores en pedidos** en los próximos dos años.  
+
+Descripción | Reducir los costos asociados a errores en la entrega de pedidos en un 10%
+---|---
+Tiempo de cumplimiento | En los próximos 2 años
+Mejora esperada del negocio | Los errores en la entrega de pedidos le cuestan a CCP USD 800,000 anuale s ∗∗Reducir estos costos en un 10%∗∗ equivaldrá a USD 80,000 anuales, mejorando la satisfacción del cliente y la eficiencia operativa.
+Cómo puede afectar la arquitectura | Existirá un mayor número de usuarios en simultáneo, por lo tanto, el sistema debe ser adaptable a situaciones de alta demanda. Las locaciones geográficas aumentarán la dificultad de despliegue. Además, el rendimiento de la solución puede disminuir si se introduce latencia por la locación. Las regulaciones legales respecto del manejo de información pueden variar en cada país o zona geográfica, estas deben ser tenidas en cuenta. El atributo de seguridad puede verse afectado debido a los estándares y/o regulaciones de seguridad locales
 
 ### **1.2 Automatización y control de inventarios**
 - Implementar un sistema que registre el ingreso y salida de productos en bodegas en tiempo real.  
-- Disminuir en un **60% las pérdidas por productos perecederos** en un año.  
+
+Descripción | Reducir las pérdidas por productos perecederos en un 60%
+---|---
+Tiempo de cumplimiento | 1 año
+Mejora esperada del negocio | Las pérdidas actuales por productos perecederos ascienden a USD 450,000 ∗∗Reducir estos costos en un 60%∗∗ equivaldrá a USD 270,000 anuales, mejorando la rentabilidad y la eficiencia operativa.
+Cómo puede afectar la arquitectura | El sistema debe incluir un módulo de gestión de inventarios que permita monitorear en tiempo real el estado de los productos perecederos (fechas de vencimiento, cadena de frío, etc.). Debe implementarse un algoritmo que optimice las compras de productos perecederos, basado en la rotación de inventarios y la demanda proyectada.
 
 ### **1.3 Mejoras en la fuerza de ventas**
 - Dotar a los vendedores de una app móvil que les permita registrar pedidos en línea, consultar inventarios en tiempo real y optimizar rutas de visita.  
