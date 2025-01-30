@@ -36,8 +36,13 @@ Cómo puede afectar la arquitectura | El sistema debe incluir un módulo de gest
 - Asegurar la disponibilidad del sistema en un **99.9% (7x24x365).**  
 
 ### **1.4 Optimización de la logística y entregas**
-- Implementar una aplicación web para la gestión de entregas y rutas.  
-- Reducir en un **15% los costos de transporte** optimizando la distribución de productos.  
+- Implementar una aplicación web para la gestión de entregas y rutas.
+
+Descripción | Optimizar la generación de rutas de entrega **en menos de 5 segundos**.
+---|---
+Tiempo de cumplimiento | Apenas se entregue el proyecto (16 semanas)
+Mejora esperada del negocio | Se espera aumentar la satisfacción de los clientes al poder entregar los pedidos más rápido.
+Cómo puede afectar la arquitectura | Se debe generar la herramienta de forma que cumpla con el requisito de velocidad. Este sistema debe adaptarse a poder tener muchas rutas en los diferentes países, por lo que se tiene que tener en cuenta la capacidad inicial y la capacidad de rutas que se pueden tener a futuro.
 
 ### **1.5 Mejorar la experiencia del cliente**
 - Proveer una app móvil para clientes que permita la consulta y gestión de pedidos de forma autónoma.
