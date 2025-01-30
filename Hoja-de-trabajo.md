@@ -18,7 +18,12 @@ Mejora esperada del negocio | Los errores en la entrega de pedidos le cuestan a 
 Cómo puede afectar la arquitectura | Existirá un mayor número de usuarios en simultáneo, por lo tanto, el sistema debe ser adaptable a situaciones de alta demanda. Las locaciones geográficas aumentarán la dificultad de despliegue. Además, el rendimiento de la solución puede disminuir si se introduce latencia por la locación. Las regulaciones legales respecto del manejo de información pueden variar en cada país o zona geográfica, estas deben ser tenidas en cuenta. El atributo de seguridad puede verse afectado debido a los estándares y/o regulaciones de seguridad locales.
 
 ### **1.2 Automatización y control de inventarios**
-- Implementar un sistema que registre el ingreso y salida de productos en bodegas en tiempo real.  
+
+Descripción | Implementar un sistema que registre el ingreso y salida de productos en bodegas en tiempo real.
+---|---
+Tiempo de cumplimiento | Apenas se entregue el proyecto (16 semanas)
+Mejora esperada del negocio | Tener un sistema que en tiempo real te diga el inventario de CCP mejoraría la capacidad de respuesta de la empresa frente a sus clientes, dando información certera frente a la disponibilidad de los productos. Esta información debe estar actualizada en **menos de 2 segundos**.
+Cómo puede afectar la arquitectura | Si es utilizada por 30 bodegas en 5 países diferentes se debe considerar tener una latencia muy baja teniendo en cuenta las capacidades de computación de los servidores que se utilicen. Tener en cuenta usuarios simultáneos utilizando este sistema y proyectar una escalabilidad para un eventual crecimiento de bodegas y países de CCP.
 
 Descripción | Reducir las pérdidas por productos perecederos en un 60%
 ---|---
