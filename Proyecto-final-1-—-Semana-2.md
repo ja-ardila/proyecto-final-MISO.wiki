@@ -2,7 +2,10 @@
 
 ## Documento del alcance
 
-[Documento del alcance]()
+[EDT Tabular](https://github.com/user-attachments/files/18596264/EDT.pdf)
+
+[EDT en árbol](https://github.com/user-attachments/files/18596269/EDT.CCP.pdf)
+
 
 ## Hoja de trabajo
 
