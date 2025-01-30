@@ -146,19 +146,19 @@ Se debe registrar log de auditoría | El 100% de los ingresos y peticiones
 #### **4.2.5 Escalabilidad**
 - El sistema debe manejar **mínimo 100 pedidos por minuto** y escalar hasta **400 pedidos por minuto en picos de demanda**.
 
-ID | Escalabilidad #001 | Versión | V.1
--- | -- | -- | --
-Fuente | Estímulo | Artefacto | Ambiente
-Vendedor o Cliente | Se reciben pedidos a procesar | Sistema | Operación en alta demanda
+ID | Escalabilidad #001
+-- | --
+Fuente | Estímulo
+Vendedor o Cliente | Se reciben pedidos a procesar
 Respuesta | Medida de la respuesta
 El sistema procesa los pedidos | Debe manejar mínimo 100 pedidos por minuto en condiciones normales y escalar hasta 400 pedidos por minuto en picos de demanda
 
 - Debe soportar un incremento del **30% en el número de usuarios simultáneos** sin afectar el rendimiento.
 
-ID | Escalabilidad #002 | Versión | V.1
--- | -- | -- | --
-Fuente | Estímulo | Artefacto | Ambiente
-Usuario | El usuario opera el sistema | Sistema | Operación en alta demanda
+ID | Escalabilidad #002
+-- | --
+Fuente | Estímulo
+Usuario | El usuario opera el sistema
 Respuesta | Medida de la respuesta
 El sistema soporta el incremento de usuarios sin afectar el rendimiento | Debe mantener un tiempo de respuesta de 2 segundos o menos para operaciones críticas con un incremento del 30% en usuarios simultáneos.
 
@@ -167,36 +167,36 @@ El sistema soporta el incremento de usuarios sin afectar el rendimiento | Debe m
 #### **4.2.6 Latencia**
 - El tiempo de registro de un cliente debe ser menor a **1 segundo**.
 
-ID | Latencia #001 | Versión | V.1
--- | -- | -- | --
-Fuente | Estímulo | Artefacto | Ambiente
-Un usuario final | Se realiza registro de un nuevo cliente | Sistema | Operación normal
+ID | Latencia #001
+-- | --
+Fuente | Estímulo
+Un usuario final | Se realiza registro de un nuevo cliente
 Respuesta | Medida de la respuesta
 El sistema procesa y almacena la información del cliente correctamente  | En menos de **1 segundo**.
 
 - La consulta de pedidos debe ejecutarse en menos de **2 segundos**.
 
-ID | Latencia #002 | Versión | V.1
--- | -- | -- | --
-Fuente | Estímulo | Artefacto | Ambiente
-Un usuario final | Se realiza la consulta de pedidos en la plataforma | Sistema | Operación normal
+ID | Latencia #002
+-- | -- 
+Fuente | Estímulo
+Un usuario final | Se realiza la consulta de pedidos en la plataforma
 Respuesta | Medida de la respuesta
 LEl sistema recupera y muestra la información de los pedidos correctamente | El tiempo de respuesta no debe superar 2 segundos
 
 - El cálculo de rutas de entrega debe completarse en **menos de 5 segundos**.
 
-ID | Latencia #003 | Versión | V.1
--- | -- | -- | --
-Fuente | Estímulo | Artefacto | Ambiente
-Encargados de logística | Se solicita el cálculo de la mejor ruta de entrega para un pedido | Sistema | Operación normal
+ID | Latencia #003
+-- | -- 
+Fuente | Estímulo
+Encargados de logística | Se solicita el cálculo de la mejor ruta de entrega para un pedido
 Respuesta | Medida de la respuesta
 El sistema procesa la solicitud y devuelve la mejor ruta de entrega | El cálculo debe completarse en menos de **5 segundos**
 
 - El algoritmo de cálculo para la optimización de compras debe generar su resultado en **menos de 4 segundos**.
 
-ID | Latencia #004 | Versión | V.1
--- | -- | -- | --
-Fuente | Estímulo | Artefacto | Ambiente
-Área de compras | Se solicita el cálculo para optimizar las compras de productos | Sistema | Operación normal
+ID | Latencia #004 
+-- | --
+Fuente | Estímulo 
+Área de compras | Se solicita el cálculo para optimizar las compras de productos 
 Respuesta | Medida de la respuesta
 El sistema procesa la solicitud y genera el plan de compra óptimo | El cálculo debe completarse en menos de **4 segundos**
