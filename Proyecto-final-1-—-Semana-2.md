@@ -114,7 +114,23 @@ Se debe registrar log de auditoría | El 100% de los ingresos y peticiones
 
 #### **4.2.5 Escalabilidad**
 - El sistema debe manejar **mínimo 100 pedidos por minuto** y escalar hasta **400 pedidos por minuto en picos de demanda**.
+
+ID | Escalabilidad #001 | Versión | V.1
+-- | -- | -- | --
+Fuente | Estímulo | Artefacto | Ambiente
+Vendedor o Cliente | Se reciben pedidos a procesar | Sistema | Operación en alta demanda
+Respuesta | Medida de la respuesta
+El sistema procesa los pedidos | Debe manejar mínimo 100 pedidos por minuto en condiciones normales y escalar hasta 400 pedidos por minuto en picos de demanda
+
 - Debe soportar un incremento del **30% en el número de usuarios simultáneos** sin afectar el rendimiento.
+
+ID | Escalabilidad #002 | Versión | V.1
+-- | -- | -- | --
+Fuente | Estímulo | Artefacto | Ambiente
+Usuario | El usuario opera el sistema | Sistema | Operación en alta demanda
+Respuesta | Medida de la respuesta
+El sistema soporta el incremento de usuarios sin afectar el rendimiento | Debe mantener un tiempo de respuesta de 2 segundos o menos para operaciones críticas con un incremento del 30% en usuarios simultáneos.
+
 - La arquitectura debe permitir agregar instancias de servidores dinámicamente según la demanda.
 
 #### **4.2.6 Latencia**
