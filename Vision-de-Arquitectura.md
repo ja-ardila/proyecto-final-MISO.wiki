@@ -37,6 +37,9 @@ El impacto en el negocio de estas deficiencias afecta directamente en la rentabi
 
 ## **8.  Modelo de Componentes**
 
+![CCP-MISO](https://github.com/user-attachments/assets/0a9d9235-c39c-457f-84d7-bb06a81afe77)
+
+
 ---
 
 ## **9.  Modelo de Despliegue**
