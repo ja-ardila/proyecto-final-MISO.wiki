@@ -194,9 +194,33 @@ Respuesta | Medida de la respuesta
 La información brindada cuenta con enmascaramiento de datos | **100% de las veces**
 
 #### **4.2.4 Disponibilidad**
+
 - El sistema debe estar disponible **99.9% del tiempo (7x24x365)**.
+
+ID | Disponibilidad #001
+-- | --
+Fuente | Estímulo 
+Usuario | Utilizar le sistema 
+Respuesta | Medida de la respuesta
+Sistema operativo y disponible | **99.9% del tiempo (7x24x365)**
+
 - La infraestructura debe contar con redundancia para evitar caídas del servicio.
+
+ID | Disponibilidad #002
+-- | --
+Fuente | Estímulo 
+Usuario | Utilizar el sistema cuando se produjo una caída del servicio 
+Respuesta | Medida de la respuesta
+Sistema disponible gracias a redundancia | **99.9% del tiempo**
+
 - Se deben implementar mecanismos de recuperación ante fallos con un **RTO (Recovery Time Objective) menor a 5 minutos**.
+
+ID | Disponibilidad #003
+-- | --
+Fuente | Estímulo 
+Usuario | Utilizar el sistema luego de presentarse un fallo en este 
+Respuesta | Medida de la respuesta
+Sistema recuperado y en funcionamiento | **RTO menor a 5 minutos**
 
 #### **4.2.5 Escalabilidad**
 - El sistema debe manejar **mínimo 100 pedidos por minuto** y escalar hasta **400 pedidos por minuto en picos de demanda**.
