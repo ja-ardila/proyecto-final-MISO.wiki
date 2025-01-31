@@ -1,4 +1,4 @@
-## Vision de Arquitectura
+## Visión de Arquitectura
 
 
 ## **1. Problema de Negocio**
