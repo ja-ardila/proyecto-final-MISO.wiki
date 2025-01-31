@@ -57,28 +57,45 @@ El impacto en el negocio de estas deficiencias afecta directamente en la rentabi
 
 ---
 
-## **5. Esfuerzo estimado**
+## **5. Restricciones de Tecnología**
+1. **Integración con sistemas existentes:**  
+   - El sistema debe integrar los módulos de inventario, compras y ventas.  
+2. **Disponibilidad y rendimiento:**  
+   - **Disponibilidad 99.9%**  
+   - Respuesta de consultas en menos de **2 segundos**.  
+3. **Seguridad:**  
+   - Autenticación mediante **OAuth 2.0** y cifrado de datos sensibles.  
+4. **Escalabilidad:**  
+   - La arquitectura debe permitir la escalabilidad horizontal para manejar carga variable.  
+5. **Tecnologías definidas:**
+   - **Backend:** Python (Flask)
+   - **Base de datos:** PostgreSQL
+   - **Frontend web:** Angular
+   - **Aplicación móvil:** Kotlin y Java
+   - **Infraestructura:** Google Cloud
+
+## **6. Esfuerzo estimado**
 
 ---
 
-## **6.  Modelo de contexto**
+## **7.  Modelo de contexto**
 ![Trabajo_final-Contexto drawio](https://github.com/user-attachments/assets/47d7e7f1-df7d-493d-aa04-de66c5132311)
 
 ---
 
-## **7.  Modelo de Dominio**
+## **8.  Modelo de Dominio**
 ![Trabajo_final-Dominio drawio](https://github.com/user-attachments/assets/247d6321-e4bb-415a-80ee-b138f8f9ce1d)
 
 ---
 
-## **8.  Modelo de Componentes**
+## **9.  Modelo de Componentes**
 
 ![CCP-MISO](https://github.com/user-attachments/assets/0a9d9235-c39c-457f-84d7-bb06a81afe77)
 
 
 ---
 
-## **9.  Modelo de Despliegue**
+## **10.  Modelo de Despliegue**
 
 ---
 
