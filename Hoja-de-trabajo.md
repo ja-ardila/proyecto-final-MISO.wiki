@@ -106,24 +106,24 @@ Latencia|Es el tiempo que tarda el sistema en responder a una solicitud del usua
 
 #### ***4.2.1 Seguridad***
 
-ID | Seguridad #001 | Versión | V.1
--- | -- | -- | --
-Fuente | Estímulo | Artefacto | Ambiente
-Usuario de aplicación web o móvil | Se realiza una transacción en el sistema | Sistema | Operación normal
+ID | Seguridad #001
+-- | --
+Fuente | Estímulo
+Usuario de aplicación web o móvil | Se realiza una transacción en el sistema
 Respuesta | Medida de la respuesta
 La transacción deben estar cifradas con **TLS 1.2 o superior**  | El 100% de las transacciones
 
-ID | Seguridad #002 | Versión | V.1
--- | -- | -- | --
-Fuente | Estímulo | Artefacto | Ambiente
-Usuario de aplicación web o móvil | Se realiza ingreso al sistema | Sistema | Operación normal
+ID | Seguridad #002
+-- | --
+Fuente | Estímulo
+Usuario de aplicación web o móvil | Se realiza ingreso al sistema
 Respuesta | Medida de la respuesta
 Se debe utilizar **OAuth 2.0** para la autenticación y autorización de usuarios | El 100% de los ingresos y peticiones
 
-ID | Seguridad #003 | Versión | V.1
--- | -- | -- | --
-Fuente | Estímulo | Artefacto | Ambiente
-Usuario de aplicación web o móvil | Se realiza ingreso y/o operaciones en el sistema | Sistema | Operación normal
+ID | Seguridad #003
+-- | --
+Fuente | Estímulo
+Usuario de aplicación web o móvil | Se realiza ingreso y/o operaciones en el sistema
 Respuesta | Medida de la respuesta
 Se debe registrar log de auditoría | El 100% de los ingresos y peticiones
 
