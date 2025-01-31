@@ -116,9 +116,9 @@ La transacción deben estar cifradas con **TLS 1.2 o superior**  | El 100% de la
 ID | Seguridad #002
 -- | --
 Fuente | Estímulo
-Usuario de aplicación web o móvil | Se realiza ingreso al sistema
+Usuario que no debe tener acceso al sistema | Se realiza intento de ingreso al sistema
 Respuesta | Medida de la respuesta
-Se debe utilizar **OAuth 2.0** para la autenticación y autorización de usuarios | El 100% de los ingresos y peticiones
+Impedir ingreso y autorización de usuario que no se pueda **autenticar mediante OAuth 2.0** | El 100% de los intentos de ingreso
 
 ID | Seguridad #003
 -- | --
@@ -128,10 +128,42 @@ Respuesta | Medida de la respuesta
 Se debe registrar log de auditoría | El 100% de los ingresos y peticiones
 
 #### **4.2.2 Integración**
+
 - El sistema debe permitir la integración del módulo de compras con los módulos de inventario y ventas en **menos de 2 segundos**.
+
+ID | Integración #001
+-- | --
+Fuente | Estímulo
+Usuario de la aplicación web o móvil | Se realiza compra con base en los productos que hay e inventario y con base en las ventas realizadas
+Respuesta | Medida de la respuesta
+Se pueden ver los productos en inventario y los productos vendidos para poder realizar una nueva compra | **Menos de 2 segundos**.
+
 - La modificación de reglas tributarias y comerciales debe realizarse en **menos de 10 horas/hombre**.
+
+ID | Integración #002
+-- | --
+Fuente | Estímulo
+Administrador del sistema | Solicitar modificación de reglas tributarias y comerciales
+Respuesta | Medida de la respuesta
+Reglas tributarias y comerciales modificadas | **Menos de 10 horas/hombre**
+
 - La información del inventario debe actualizarse en tiempo real con cada nuevo pedido o ajuste de stock.
+
+ID | Integración #003
+-- | --
+Fuente | Estímulo
+Usuario app web o móvil | Ir a la sección de la app en donde se puede ver la información del inventario
+Respuesta | Medida de la respuesta
+Ver la información en tiempo real del inventario | **Menos de 2 segundos**
+
 - El algoritmo de cálculo para la optimización de compras debe poder ser modificado, actualizado o mejorado en **menos de 30 horas/hombre**.
+
+ID | Integración #004
+-- | --
+Fuente | Estímulo
+Director de compras | Programar ajuste/modificación en el algoritmo de cálculo para la optimización de compras
+Respuesta | Medida de la respuesta
+Algoritmo para la optimización de compras modificado | **Menos de 30 horas/hombre**
 
 #### **4.2.3 Confidencialidad**
 - Los datos de clientes y proveedores deben estar cifrados en reposo y en tránsito.
