@@ -11,6 +11,23 @@ El impacto en el negocio de estas deficiencias afecta directamente en la rentabi
 
 ## **2. Objetivos de Stakeholders**
 
+•	Director General de CCP
+o	Expandir la participación en el mercado en 3% anual durante los próximos 4 años.
+o	Reducir en un 10% los costos por errores en las entregas en los próximos 2 años.
+o	Reducir en un 60% las pérdidas por productos perecederos vencidos en el siguiente año.
+o	Mejorar la cobertura en zonas remotas con entregas más eficientes.
+•	Director de Compras
+o	Optimizar la combinación de productos y cantidades compradas para evitar excedentes o escasez.
+o	Obtener visibilidad clara del portafolio de productos disponibles y su demanda real.
+o	Reducir pérdidas por productos perecederos mal almacenados o vencidos.
+•	Directora de Ventas
+o	Proveer herramientas a los vendedores para mejorar la gestión de pedidos y clientes.
+o	Mejorar la precisión del inventario disponible para evitar ofrecer productos inexistentes.
+o	Usar la información del mercado para recomendar productos adecuados a cada cliente.
+•	Director de Logística
+o	Reducir las pérdidas por robos de mercancía y errores en la preparación de pedidos.
+o	Mejorar la seguridad en la recolección de pagos para minimizar riesgos financieros.
+o	Optimizar la planificación de envíos y rutas de entrega.
 
 
 ---
@@ -32,6 +49,7 @@ El impacto en el negocio de estas deficiencias afecta directamente en la rentabi
 ---
 
 ## **7.  Modelo de Dominio**
+![Trabajo_final-Dominio drawio](https://github.com/user-attachments/assets/247d6321-e4bb-415a-80ee-b138f8f9ce1d)
 
 ---
 
