@@ -167,8 +167,31 @@ Algoritmo para la optimización de compras modificado | **Menos de 30 horas/homb
 
 #### **4.2.3 Confidencialidad**
 - Los datos de clientes y proveedores deben estar cifrados en reposo y en tránsito.
+
+ID | Confidencialidad #001
+-- | --
+Fuente | Estímulo
+Encargado de compras o cliente | Ingreso de datos al sistema
+Respuesta | Medida de la respuesta
+Datos cifrados en reposo y en tránsito | **100% de las veces**
+
 - Solo usuarios con permisos específicos podrán acceder a información sensible.
+
+ID | Confidencialidad #002
+-- | --
+Fuente | Estímulo
+Usuario sin permisos necesarios | Intento de ingreso a información sensible
+Respuesta | Medida de la respuesta
+Impedimento para poder acceder a esta información sensible | **100% de las veces**
+
 - Implementación de enmascaramiento de datos en consultas que contengan información sensible.
+
+ID | Confidencialidad #003
+-- | --
+Fuente | Estímulo
+Usuario | Realizar búsqueda que tenga información sensible
+Respuesta | Medida de la respuesta
+La información brindada cuenta con enmascaramiento de datos | **100% de las veces**
 
 #### **4.2.4 Disponibilidad**
 - El sistema debe estar disponible **99.9% del tiempo (7x24x365)**.
