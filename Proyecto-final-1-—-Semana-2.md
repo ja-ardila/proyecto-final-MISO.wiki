@@ -17,4 +17,4 @@
 
 ## Visión de arquitectura
 
-[Visión de arquitectura](Vision-de-arquitectura)
+[Visión de arquitectura](Visión-de-arquitectura)
