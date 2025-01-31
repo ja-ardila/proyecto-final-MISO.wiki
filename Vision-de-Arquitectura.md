@@ -30,10 +30,28 @@ El impacto en el negocio de estas deficiencias afecta directamente en la rentabi
 ---
 
 ## **3. Riesgos**
-   
+     - Falta de integración con sistemas existentes.  
+     - Fallas en la sincronización de inventarios en tiempo real.    
+     - Baja adopción del sistema por los vendedores.  
+     - Problemas en la planificación de rutas de entrega. 
+     - Brechas de seguridad en la gestión de pagos. 
+     - Retrasos en la implementación debido a restricciones de tiempo. 
+     - Falta de escalabilidad para procesar picos de demanda. 
 ---
 
 ## **4. Restricciones de Negocio**
+
+1. **Tiempo de entrega del prototipo:**  
+   - **16 semanas** para diseñar y desarrollar una versión funcional del sistema.  
+2. **Capacidad del equipo:**  
+   - **Máximo 4 personas en planeación, diseño y arquitectura** durante las primeras 8 semanas.  
+   - **Máximo 4 personas en desarrollo** durante las siguientes 8 semanas.  
+3. **Presupuesto limitado:**  
+   - Se debe priorizar funcionalidades esenciales para el prototipo.  
+4. **Cumplimiento de normativas comerciales y tributarias:**  
+   - Adaptación a las regulaciones de los 5 países donde opera CCP.  
+5. **Escalabilidad del sistema:**  
+   - El sistema debe soportar **mínimo 100 pedidos por minuto** con capacidad de escalar a **400 pedidos por minuto en picos de demanda.**  
 
 ---
 
