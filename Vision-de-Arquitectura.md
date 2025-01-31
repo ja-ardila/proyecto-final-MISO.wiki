@@ -31,13 +31,13 @@ El impacto en el negocio de estas deficiencias afecta directamente en la rentabi
 
 ## **3. Riesgos**
 
-     - Falta de integración con sistemas existentes.  
-     - Fallas en la sincronización de inventarios en tiempo real.    
-     - Baja adopción del sistema por los vendedores.  
-     - Problemas en la planificación de rutas de entrega. 
-     - Brechas de seguridad en la gestión de pagos. 
-     - Retrasos en la implementación debido a restricciones de tiempo. 
-     - Falta de escalabilidad para procesar picos de demanda. 
+* Falta de integración con sistemas existentes.  
+* Fallas en la sincronización de inventarios en tiempo real.    
+* Baja adopción del sistema por los vendedores.  
+* Problemas en la planificación de rutas de entrega. 
+* Brechas de seguridad en la gestión de pagos. 
+* Retrasos en la implementación debido a restricciones de tiempo. 
+* Falta de escalabilidad para procesar picos de demanda. 
 
 ---
 
