@@ -15,19 +15,18 @@ El impacto en el negocio de estas deficiencias afecta directamente en la rentabi
    - Reducir en un 10% los costos por errores en las entregas en los próximos 2 años.
    - Reducir en un 60% las pérdidas por productos perecederos vencidos en el siguiente año.
    - Mejorar la cobertura en zonas remotas con entregas más eficientes.
-2. **Director de Compras:**  
+2. **Director de Compras de CCP:**  
    - Optimizar la combinación de productos y cantidades compradas para evitar excedentes o escasez.
    - Obtener visibilidad clara del portafolio de productos disponibles y su demanda real.
    - Reducir pérdidas por productos perecederos mal almacenados o vencidos.
-3. **Directora de Ventas:**  
+3. **Directora de Ventas de CCP:**  
    - Proveer herramientas a los vendedores para mejorar la gestión de pedidos y clientes.
    - Mejorar la precisión del inventario disponible para evitar ofrecer productos inexistentes.
    -  Usar la información del mercado para recomendar productos adecuados a cada cliente.  
-4. **Director de Logística:**  
+4. **Director de Logística de CCP:**  
    - Reducir las pérdidas por robos de mercancía y errores en la preparación de pedidos.
    - Mejorar la seguridad en la recolección de pagos para minimizar riesgos financieros.
    - Optimizar la planificación de envíos y rutas de entrega.
-
 ---
 
 ## **3. Riesgos**
