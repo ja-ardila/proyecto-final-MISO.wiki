@@ -45,6 +45,7 @@ El impacto en el negocio de estas deficiencias afecta directamente en la rentabi
 ---
 
 ## **6.  Modelo de contexto**
+![Trabajo_final-Contexto drawio](https://github.com/user-attachments/assets/47d7e7f1-df7d-493d-aa04-de66c5132311)
 
 ---
 
