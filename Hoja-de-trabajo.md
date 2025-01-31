@@ -196,6 +196,13 @@ El sistema soporta el incremento de usuarios sin afectar el rendimiento | Debe m
 
 - La arquitectura debe permitir agregar instancias de servidores dinámicamente según la demanda.
 
+ID | Escalabilidad #003
+-- | --
+Fuente | Estímulo
+Usuarios varios | Gran demanda de ingreso a la aplicación, muchos usuarios utilizando el sistema al mismo tiempo
+Respuesta | Medida de la respuesta
+Instancias de servidores nuevas agregadas automáticamente | Incremental a medida que vaya aumentando la demanda
+
 #### **4.2.6 Latencia**
 - El tiempo de registro de un cliente debe ser menor a **1 segundo**.
 
