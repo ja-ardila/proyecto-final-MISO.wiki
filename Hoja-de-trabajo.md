@@ -101,6 +101,7 @@ Confidencialidad|Garantiza que solo las personas o sistemas autorizados puedan a
 Disponibilidad|Es la capacidad del sistema para estar operativo y accesible cuando los usuarios lo necesitan, minimizando tiempos de inactividad y asegurando la continuidad del servicio.
 Escalabilidad|Es la capacidad del sistema para manejar un aumento en la carga de trabajo sin degradar el rendimiento.
 Latencia|Es el tiempo que tarda el sistema en responder a una solicitud del usuario.
+Facilidad de modificación|Es la capacidad de un sistema para ser modificado de manera eficiente y efectiva, ya sea para corregir errores, adaptarse a nuevos requisitos, mejorar su funcionalidad o realizar cambios en su configuración.
 
 ### **4.2 Escenarios de Calidad**
 
@@ -286,3 +287,33 @@ Fuente | Estímulo
 Área de compras | Se solicita el cálculo para optimizar las compras de productos 
 Respuesta | Medida de la respuesta
 El sistema procesa la solicitud y genera el plan de compra óptimo | El cálculo debe completarse en menos de **4 segundos**
+
+#### **4.2.7 Facilidad de Modificación**
+
+ID | Facilidad de Modificación #001 
+-- | --
+Fuente | Estímulo 
+Desarrollador | Se actualizan las reglas tributarias o legales aplicables a la venta de productos en un país
+Respuesta | Medida de la respuesta
+Se actualiza la regla correctamente | La actualización debe realizarse en menos de **10 horas/hombre**
+
+ID | Facilidad de Modificación #002
+-- | --
+Fuente | Estímulo 
+Desarrollador | Se modifica el algoritmo de cálculo para optimización de compras
+Respuesta | Medida de la respuesta
+Se modifica el algoritmo correctamente | La actualización debe realizarse en menos de **30 horas/hombre**
+
+ID | Facilidad de Modificación #003
+-- | --
+Fuente | Estímulo 
+Desarrollador | Crear nuevo reporte de ventas
+Respuesta | Medida de la respuesta
+Se crea el nuevo reporte correctamente | La creación debe realizarse en menos de **1 hora/hombre**
+
+ID | Facilidad de Modificación #004
+-- | --
+Fuente | Estímulo 
+Desarrollador | Se modifica el algoritmo de cálculo de rutas
+Respuesta | Medida de la respuesta
+Se modifica el algoritmo correctamente | La actualización debe realizarse en menos de **20 horas/hombre**
