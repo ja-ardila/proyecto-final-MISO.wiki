@@ -4,10 +4,14 @@
 ## **1. Objetivos**
 ### **1.1 Optimización del proceso de compras**
 
+| **Descripción** | Implementar un módulo de compras que permita gestionar proveedores, productos y pedidos de manera eficiente. |
+| --- | --- |
+| **Tiempo de cumplimiento / medición del objetivo** | 16 semanas para el desarrollo del prototipo. Medición trimestral de la efectividad del módulo. |
+| **Mejora esperada del negocio** | Reducción del **10% en los costos por errores en pedidos** en dos años. |
 
 Descripción | Implementar un módulo de compras que permita gestionar proveedores, productos y pedidos de manera eficiente.
 ---|---
-Tiempo de cumplimiento | 16 semanas después de comenzar el proyecto (cuando se haga entrega del proyecto)
+Tiempo de cumplimiento / medición del objetivo | Apenas se entregue el proyecto. Reducción de errores en un 10% en los siguientes 2 años.
 Mejora esperada del negocio | Se busca mejorar la compra de productos que ofrece CCP, facilitando esta labor y reduciendo errores.
 
 Descripción | Reducir los costos asociados a errores en la entrega de pedidos en un 10%
@@ -31,10 +35,13 @@ Mejora esperada del negocio | Las pérdidas actuales por productos perecederos a
 
 Descripción | Dotar a los vendedores de una app móvil que les permita registrar pedidos en línea, consultar inventarios en tiempo real y optimizar rutas de visita.
 --- | ---
-Tiempo de cumplimiento | Apenas se entregue el proyecto
-Mejora esperada del negocio | 
- 
-- Asegurar la disponibilidad del sistema en un **99.9% (7x24x365).**  
+Tiempo de cumplimiento / medición del objetivo | Apenas se entregue el proyecto. App debe poder hacer cada una de estas cosas en menos de 2 segundos.
+Mejora esperada del negocio | Disminuir la pérdida de ventas y disminuir las insatisfacciones de los clientes.
+
+Descripción | Asegurar la disponibilidad del sistema en un **99.9% (7x24x365).**
+--- | ---
+Tiempo de cumplimiento / medición del objetivo | **99,9% de las veces**
+Mejora esperada del negocio | Reducir la falta de operación del sistema, generando máxima productividad posible.
 
 ### **1.4 Optimización de la logística y entregas**
 - Implementar una aplicación web para la gestión de entregas y rutas.
