@@ -29,12 +29,11 @@ Tiempo de cumplimiento / medición del objetivo | **99,9% de las veces**
 Mejora esperada del negocio | Reducir la falta de operación del sistema, generando máxima productividad posible.
 
 ### **1.4 Optimización de la logística y entregas**
-- Implementar una aplicación web para la gestión de entregas y rutas.
 
-Descripción | Optimizar la generación de rutas de entrega **en menos de 5 segundos**.
----|---
-Tiempo de cumplimiento | Apenas se entregue el proyecto (16 semanas)
-Mejora esperada del negocio | Se espera aumentar la satisfacción de los clientes al poder entregar los pedidos más rápido.
+| **Descripción** | Implementar una aplicación web para la gestión de entregas y rutas. |
+| --- | --- |
+| **Tiempo de cumplimiento / medición del objetivo** | Despliegue del módulo en 16 semanas. Generación de rutas de entrega **en menos de 5 segundos**. |
+| **Mejora esperada del negocio** | Reducción del **15% en los costos de transporte** optimizando la distribución de productos. Esto aumentaría la satisfacción de los cliente al poder entregar los pedidos **en menos de 48 horas**. |
 
 ### **1.5 Mejorar la experiencia del cliente**
 - Proveer una app móvil para clientes que permita la consulta y gestión de pedidos de forma autónoma.
