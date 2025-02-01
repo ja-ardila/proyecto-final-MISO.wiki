@@ -36,12 +36,11 @@ Mejora esperada del negocio | Reducir la falta de operación del sistema, genera
 | **Mejora esperada del negocio** | Reducción del **15% en los costos de transporte** optimizando la distribución de productos. Esto aumentaría la satisfacción de los cliente al poder entregar los pedidos **en menos de 48 horas**. |
 
 ### **1.5 Mejorar la experiencia del cliente**
-- Proveer una app móvil para clientes que permita la consulta y gestión de pedidos de forma autónoma.
 
-Descripción | Asegurar que **el tiempo de registro de un cliente sea menor a 1 segundo** y la consulta de pedidos menor a 2 segundos.
----|---
-Tiempo de cumplimiento | Apenas se entregue el proyecto (16 semanas)
-Mejora esperada del negocio | Queremos aumentar la satisfacción de los clientes frente a la empresa CCP, para esto debemos tener en cuenta que su tiempo es muy valioso y por esto mismo **el tiempo de registro de un cliente debe ser menor a 1 segundo** y **el tiempo de consulta de un pedido debe ser menor a 2 segundos**. La satisfacción de los clientes se verá reflejada en más ventas para CCP.
+| **Descripción** | Proveer una app móvil para clientes que permita la consulta y gestión de pedidos de forma autónoma. |
+| --- | --- |
+| **Tiempo de cumplimiento / medición del objetivo** | Implementación en 16 semanas. tiempo de registro de un cliente sea **menor a 1 segundo** y la consulta de pedidos **menor a 2 segundos**. |
+| **Mejora esperada del negocio** | Queremos aumentar la satisfacción de los clientes frente a la empresa CCP, para esto debemos tener en cuenta que su tiempo es muy valioso. La satisfacción de los clientes se verá reflejada en más ventas para CCP. |
 
 ---
 
