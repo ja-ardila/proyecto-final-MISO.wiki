@@ -18,15 +18,10 @@
 
 ### **1.3 Mejoras en la fuerza de ventas**
 
-Descripción | Dotar a los vendedores de una app móvil que les permita registrar pedidos en línea, consultar inventarios en tiempo real y optimizar rutas de visita.
---- | ---
-Tiempo de cumplimiento / medición del objetivo | Apenas se entregue el proyecto. App debe poder hacer cada una de estas cosas en menos de 2 segundos.
-Mejora esperada del negocio | Disminuir la pérdida de ventas y disminuir las insatisfacciones de los clientes.
-
-Descripción | Asegurar la disponibilidad del sistema en un **99.9% (7x24x365).**
---- | ---
-Tiempo de cumplimiento / medición del objetivo | **99,9% de las veces**
-Mejora esperada del negocio | Reducir la falta de operación del sistema, generando máxima productividad posible.
+| **Descripción** | Dotar a los vendedores de una app móvil que les permita registrar pedidos en línea, consultar inventarios en tiempo real y optimizar rutas de visita. |
+| --- | --- |
+| **Tiempo de cumplimiento / medición del objetivo** | Desarrollo en 16 semanas. App debe poder hacer cada una de estas cosas en menos de 2 segundos. |
+| **Mejora esperada del negocio** | Disminuir la pérdida de ventas y disminuir las insatisfacciones de los clientes. |
 
 ### **1.4 Optimización de la logística y entregas**
 
