@@ -6,18 +6,8 @@
 
 | **Descripción** | Implementar un módulo de compras que permita gestionar proveedores, productos y pedidos de manera eficiente. |
 | --- | --- |
-| **Tiempo de cumplimiento / medición del objetivo** | 16 semanas para el desarrollo del prototipo. Medición trimestral de la efectividad del módulo. |
-| **Mejora esperada del negocio** | Reducción del **10% en los costos por errores en pedidos** en dos años. |
-
-Descripción | Implementar un módulo de compras que permita gestionar proveedores, productos y pedidos de manera eficiente.
----|---
-Tiempo de cumplimiento / medición del objetivo | Apenas se entregue el proyecto. Reducción de errores en un 10% en los siguientes 2 años.
-Mejora esperada del negocio | Se busca mejorar la compra de productos que ofrece CCP, facilitando esta labor y reduciendo errores.
-
-Descripción | Reducir los costos asociados a errores en la entrega de pedidos en un 10%
----|---
-Tiempo de cumplimiento | En los próximos 2 años
-Mejora esperada del negocio | Los errores en la entrega de pedidos le cuestan a CCP USD 800,000 anuales **Reducir estos costos en un 10%** equivaldrá a USD 80,000 anuales, mejorando la satisfacción del cliente y la eficiencia operativa.
+| **Tiempo de cumplimiento / medición del objetivo** | 16 semanas para el desarrollo del prototipo. Reducción del **10% en los costos por errores en pedidos** en dos años. |
+| **Mejora esperada del negocio** | Los errores en la entrega de pedidos le cuestan a CCP USD 800,000 anuales **Reducir estos costos en un 10%** equivaldrá a USD 80,000 anuales, mejorando la satisfacción del cliente y la eficiencia operativa. |
 
 ### **1.2 Automatización y control de inventarios**
 
