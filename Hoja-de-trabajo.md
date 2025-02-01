@@ -9,13 +9,11 @@ Descripción | Implementar un módulo de compras que permita gestionar proveedor
 ---|---
 Tiempo de cumplimiento | 16 semanas después de comenzar el proyecto (cuando se haga entrega del proyecto)
 Mejora esperada del negocio | Se busca mejorar la compra de productos que ofrece CCP, facilitando esta labor y reduciendo errores.
-Cómo puede afectar la arquitectura | Se debe tener en cuenta las regulaciones de cada país a la hora de implementar este módulo ya que cada proveedor se encontrará en un país distinto, lo que puede complicar las operaciones de adquisición de productos. También se debe tener en cuenta la divisa que cada país tendrá.
 
 Descripción | Reducir los costos asociados a errores en la entrega de pedidos en un 10%
 ---|---
 Tiempo de cumplimiento | En los próximos 2 años
 Mejora esperada del negocio | Los errores en la entrega de pedidos le cuestan a CCP USD 800,000 anuales **Reducir estos costos en un 10%** equivaldrá a USD 80,000 anuales, mejorando la satisfacción del cliente y la eficiencia operativa.
-Cómo puede afectar la arquitectura | Existirá un mayor número de usuarios en simultáneo, por lo tanto, el sistema debe ser adaptable a situaciones de alta demanda. Las locaciones geográficas aumentarán la dificultad de despliegue. Además, el rendimiento de la solución puede disminuir si se introduce latencia por la locación. Las regulaciones legales respecto del manejo de información pueden variar en cada país o zona geográfica, estas deben ser tenidas en cuenta. El atributo de seguridad puede verse afectado debido a los estándares y/o regulaciones de seguridad locales.
 
 ### **1.2 Automatización y control de inventarios**
 
@@ -23,16 +21,19 @@ Descripción | Implementar un sistema que registre el ingreso y salida de produc
 ---|---
 Tiempo de cumplimiento | Apenas se entregue el proyecto (16 semanas)
 Mejora esperada del negocio | Tener un sistema que en tiempo real te diga el inventario de CCP mejoraría la capacidad de respuesta de la empresa frente a sus clientes, dando información certera frente a la disponibilidad de los productos. Esta información debe estar actualizada en **menos de 2 segundos**.
-Cómo puede afectar la arquitectura | Si es utilizada por 30 bodegas en 5 países diferentes se debe considerar tener una latencia muy baja teniendo en cuenta las capacidades de computación de los servidores que se utilicen. Tener en cuenta usuarios simultáneos utilizando este sistema y proyectar una escalabilidad para un eventual crecimiento de bodegas y países de CCP.
 
 Descripción | Reducir las pérdidas por productos perecederos en un 60%
 ---|---
 Tiempo de cumplimiento | 1 año
 Mejora esperada del negocio | Las pérdidas actuales por productos perecederos ascienden a USD 450,000 **Reducir estos costos en un 60%** equivaldrá a USD 270,000 anuales, mejorando la rentabilidad y la eficiencia operativa.
-Cómo puede afectar la arquitectura | El sistema debe incluir un módulo de gestión de inventarios que permita monitorear en tiempo real el estado de los productos perecederos (fechas de vencimiento, cadena de frío, etc.). Debe implementarse un algoritmo que optimice las compras de productos perecederos, basado en la rotación de inventarios y la demanda proyectada.
 
 ### **1.3 Mejoras en la fuerza de ventas**
-- Dotar a los vendedores de una app móvil que les permita registrar pedidos en línea, consultar inventarios en tiempo real y optimizar rutas de visita.  
+
+Descripción | Dotar a los vendedores de una app móvil que les permita registrar pedidos en línea, consultar inventarios en tiempo real y optimizar rutas de visita.
+--- | ---
+Tiempo de cumplimiento | Apenas se entregue el proyecto
+Mejora esperada del negocio | 
+ 
 - Asegurar la disponibilidad del sistema en un **99.9% (7x24x365).**  
 
 ### **1.4 Optimización de la logística y entregas**
