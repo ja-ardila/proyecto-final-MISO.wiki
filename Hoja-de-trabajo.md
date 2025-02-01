@@ -13,7 +13,7 @@
 
 | **Descripción** | Implementar un sistema que registre el ingreso y salida de productos en bodegas en tiempo real. |
 | --- | --- |
-| **Tiempo de cumplimiento / medición del objetivo** | Esta información debe estar actualizada en **menos de 2 segundos**. Disminución del **60% en pérdidas por productos perecederos** en un año. Se espera cumplir el objetivo en 1 año. |
+| **Tiempo de cumplimiento / medición del objetivo** | Esta información debe estar actualizada en **menos de 2 segundos**. Disminución del **60% en pérdidas por productos perecederos** en **un año**. |
 | **Mejora esperada del negocio** | Tener un sistema que en tiempo real te diga el inventario de CCP mejoraría la capacidad de respuesta de la empresa frente a sus clientes, dando información certera frente a la disponibilidad de los productos. Las pérdidas actuales por productos perecederos ascienden a USD 450,000 **Reducir estos costos en un 60%** equivaldrá a USD 270,000 anuales, mejorando la rentabilidad y la eficiencia operativa. |
 
 ### **1.3 Mejoras en la fuerza de ventas**
