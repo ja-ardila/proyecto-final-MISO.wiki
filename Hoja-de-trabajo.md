@@ -62,7 +62,7 @@ Cómo puede afectar la arquitectura | El sistema debe adaptarse a situaciones de
    - **Máximo 4 personas en planeación, diseño y arquitectura** durante las primeras 8 semanas.  
    - **Máximo 4 personas en desarrollo** durante las siguientes 8 semanas.  
 3. **Presupuesto limitado:**  
-   - Se debe priorizar funcionalidades esenciales para el prototipo.  
+   - Se debe priorizar funcionalidades esenciales para el prototipo. Presupuesto estimado de $
 4. **Cumplimiento de normativas comerciales y tributarias:**  
    - Adaptación a las regulaciones de los 5 países donde opera CCP.  
 5. **Escalabilidad del sistema:**  
