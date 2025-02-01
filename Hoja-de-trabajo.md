@@ -43,7 +43,6 @@ Descripción | Optimizar la generación de rutas de entrega **en menos de 5 segu
 ---|---
 Tiempo de cumplimiento | Apenas se entregue el proyecto (16 semanas)
 Mejora esperada del negocio | Se espera aumentar la satisfacción de los clientes al poder entregar los pedidos más rápido.
-Cómo puede afectar la arquitectura | Se debe generar la herramienta de forma que cumpla con el requisito de velocidad. Este sistema debe adaptarse a poder tener muchas rutas en los diferentes países, por lo que se tiene que tener en cuenta la capacidad inicial y la capacidad de rutas que se pueden tener a futuro.
 
 ### **1.5 Mejorar la experiencia del cliente**
 - Proveer una app móvil para clientes que permita la consulta y gestión de pedidos de forma autónoma.
@@ -52,7 +51,6 @@ Descripción | Asegurar que **el tiempo de registro de un cliente sea menor a 1 
 ---|---
 Tiempo de cumplimiento | Apenas se entregue el proyecto (16 semanas)
 Mejora esperada del negocio | Queremos aumentar la satisfacción de los clientes frente a la empresa CCP, para esto debemos tener en cuenta que su tiempo es muy valioso y por esto mismo **el tiempo de registro de un cliente debe ser menor a 1 segundo** y **el tiempo de consulta de un pedido debe ser menor a 2 segundos**. La satisfacción de los clientes se verá reflejada en más ventas para CCP.
-Cómo puede afectar la arquitectura | El sistema debe adaptarse a situaciones de alta demanda de clientes y debe tener la capacidad suficiente para poder cumplir con los tiempos demandados.
 
 ---
 
