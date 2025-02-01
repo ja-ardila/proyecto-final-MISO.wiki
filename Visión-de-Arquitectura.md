@@ -96,6 +96,8 @@ El impacto en el negocio de estas deficiencias afecta directamente en la rentabi
 ---
 
 ## **10.  Modelo de Despliegue**
+![Diagrama Despliegue proyecto final](https://github.com/user-attachments/assets/b6956372-097f-45d4-9ee1-cfb8113b9f56)
+
 
 ---
 
