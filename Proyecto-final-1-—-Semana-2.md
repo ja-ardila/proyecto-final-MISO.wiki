@@ -13,7 +13,9 @@
 
 ## Documento de estrategia de pruebas  
 
-[Documento de estrategia de pruebas](https://github.com/user-attachments/files/18629580/Estrategia.de.Pruebas.pdf)
+
+[Documento de estrategia de pruebas](https://github.com/user-attachments/files/18633484/Estrategia.de.Pruebas.pdf)
+
 
 
 ## Visión de arquitectura
