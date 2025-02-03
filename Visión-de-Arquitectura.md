@@ -83,7 +83,7 @@ SEGUNDA PARTE
 
 ![image](https://github.com/user-attachments/assets/cca08884-436b-4c0b-b12b-045bbc57f2e2)
 
-Teniendo en cuenta que se tienen 4 desarrolladores con 10 horas a la semana, para un total 40 horas semanales. Al finalizar el proyecto se estima un total de 640 horas.
+### Teniendo en cuenta que se tienen 4 desarrolladores con 10 horas a la semana, para un total 40 horas semanales. Al finalizar el proyecto se estima un total de 640 horas.
 ---
 
 ## **7.  Modelo de contexto**
