@@ -4,8 +4,10 @@ Hoja de trabajo
 
 Historias de usuario
 
-[Tablero de historias](https://uniandes-team-qxwnfgzj.atlassian.net/jira/software/c/projects/PFM/boards/2/backlog?issueType=10006)
+[Tablero de historias de arquitectura](https://uniandes-team-qxwnfgzj.atlassian.net/jira/software/c/projects/PFM/boards/2/backlog?issueType=10006&label=Calidad)
 
+[Tablero de historias de usuario](https://uniandes-team-qxwnfgzj.atlassian.net/jira/software/c/projects/PFM/boards/2/backlog?issueType=10006&label=HU)
+ 
 [Calculo Velocidad](https://github.com/user-attachments/files/18720786/CalculoVelocidad.xlsx)
 
 
