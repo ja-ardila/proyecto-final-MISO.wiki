@@ -13,7 +13,8 @@
 
 ## Documento de estrategia de pruebas
 
-[]()
+[Estrategia de Pruebas Semana 3](https://github.com/user-attachments/files/18721735/Estrategia.de.Pruebas.Semana.3.pdf)
+
 
 ## Definición de frameworks y ambientes
 
