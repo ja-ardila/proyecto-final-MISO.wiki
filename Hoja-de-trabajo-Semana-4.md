@@ -94,7 +94,7 @@ Estos patrones permitirán probar si el sistema responde correctamente a la carg
 
 | **Conector** | **Tecnología Asociada** | **Comportamiento Esperado** |
 | --- | --- | --- |
-| **API Gateway** | Nginx o Traefik | Dirigir tráfico a los microservicios de pedidos e inventarios. |
+| **API Gateway** | Google Cloud API Gateway | Dirigir tráfico a los microservicios de pedidos e inventarios. |
 | **Cola de Mensajes** | RabbitMQ o Pub/Sub | Enviar los pedidos a un worker para procesamiento. |
 | **Base de Datos** | PostgreSQL | Mantener la integridad y consistencia de los pedidos. |
 
