@@ -34,7 +34,7 @@ Evaluar la capacidad del sistema para procesar **100 pedidos por minuto** bajo c
 - JMeter para pruebas de estrés.
 
 ### **Hardware**
-- Se probará en **GCP con Kubernetes** para escalado dinámico.
+- Se probará en **Cloud Run** para escalado dinámico.
 
 ## **5. Elementos de Arquitectura Involucrados**
 - **Microservicio de Pedidos** (Maneja la creación y validación de pedidos).
@@ -42,7 +42,7 @@ Evaluar la capacidad del sistema para procesar **100 pedidos por minuto** bajo c
 
 ## **6. Esfuerzo Estimado**
 - **Tiempo total:** 2 semanas.
-- **Horas hombre estimadas:** 80 horas distribuidas en 4 personas.
+- **Horas hombre estimadas:** 15 horas distribuidas en 4 personas.
 
 ---
 
@@ -62,7 +62,7 @@ La capacidad del sistema para escalar horizontalmente agregando instancias del m
 # **Patrones de Arquitectura Asociados**
 
 1. **Microservicios** → Permite escalar cada servicio de manera independiente según la demanda.
-3. **Autoescalado Horizontal** → Permite que Kubernetes escale instancias del servicio de pedidos según la carga.
+3. **Autoescalado Horizontal** → Permite que Cloud Run escale instancias del servicio de pedidos según la carga.
 
 **Asociación con el experimento:**
 Estos patrones permitirán probar si el sistema responde correctamente a la carga y si puede escalar sin afectar el rendimiento.
@@ -98,7 +98,7 @@ Estos patrones permitirán probar si el sistema responde correctamente a la carg
 | **Tecnología** | **Justificación** |
 | --- | --- |
 | **Lenguaje de Programación: Python (Flask)** | Ligero y eficiente para microservicios. |
-| **Plataforma de Despliegue: GCP (Kubernetes Engine)** | Permite autoescalado y balanceo de carga. |
+| **Plataforma de Despliegue: GCP (Cloud Run)** | Permite autoescalado y balanceo de carga. |
 | **Base de Datos: PostgreSQL** | Maneja concurrencia y transacciones de manera eficiente. |
 | **Herramienta de Análisis: JMeter** | Pruebas de carga masivas y reportes de rendimiento. |
 | **Librerías y Frameworks:** | Flask, SQLAlchemy, Uptrace. |
@@ -109,10 +109,10 @@ Estos patrones permitirán probar si el sistema responde correctamente a la carg
 
 | **Tarea** | **Responsable** | **Tiempo Estimado** |
 | --- | --- | --- |
-| Desarrollo del Microservicios de Ventas y Productos | Carlos Tiguaque | 20 horas |
-| Configuración de la base de datos | Juan Camilo Villada | 15 horas |
-| Pruebas de carga con JMeter | Juan Andrés Ardila | 10 horas |
-| Configuración de Kubernetes y autoescalado | Carlos Tiguaque y Juan Camilo Villada | 10 horas |
-| Monitoreo y métricas con Uptrace | Lucía Colorado y Juan Andrés Ardila | 10 horas |
+| Desarrollo del Microservicios de Ventas y Productos | Carlos Tiguaque y Juan Camilo Villada | 6 horas |
+| Configuración de la base de datos | Juan Camilo Villada | 1 hora |
+| Pruebas de carga con JMeter | Juan Andrés Ardila | 3 horas |
+| Configuración de Cloud Run y autoescalado | Lucía Colorado | 3 horas |
+| Monitoreo y métricas con Uptrace | Lucía Colorado y Carlos Tiguaque | 2 horas |
 
-**Total estimado:** **80 horas** distribuidas en 4 personas.  
+**Total estimado:** **15 horas** distribuidas en 4 personas.  
