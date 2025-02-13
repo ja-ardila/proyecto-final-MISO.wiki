@@ -1,6 +1,16 @@
 # Modelos de arquitectura
 
-# Diseño detallado de arquitectura
+## Vista Funcional
+
+[Modelo Funcional](https://github.com/ja-ardila/proyecto-final-MISO/wiki/Vista-Funcional)
+
+## Vista de despliegue
+
+[Modelo de Despliegue]()
+
+## Vista de información
+
+[Modelo de Información]()
 
 # **Diseño del Experimento: Prueba de Escalabilidad para el Procesamiento de Pedidos**
 
