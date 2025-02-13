@@ -116,7 +116,7 @@ Estos patrones permitirán probar si el sistema responde correctamente a la carg
 
 | **Tarea** | **Responsable** | **Tiempo Estimado** |
 | --- | --- | --- |
-| Desarrollo del Microservicios de Pedidos e Inventario | Carlos Tiguaque | 20 horas |
+| Desarrollo del Microservicios de Ventas y Productos | Carlos Tiguaque | 20 horas |
 | Configuración de la base de datos | Juan Camilo Villada | 15 horas |
 | Implementación de la cola de mensajería | Lucía Colorado | 15 horas |
 | Pruebas de carga con JMeter | Juan Andrés Ardila | 10 horas |
