@@ -26,22 +26,19 @@ Evaluar la capacidad del sistema para procesar **100 pedidos por minuto** bajo c
 
 ### **Software**
 - JMeter para pruebas de carga.
-- Prometheus + Grafana para monitoreo de métricas.
+- Uptrace para monitoreo de métricas.
 - Python (Flask) para la implementación del backend.
 
 ### **Librerías**
 - Flask + SQLAlchemy para el microservicio de pedidos.
 - JMeter para pruebas de estrés.
-- Redis para caching y reducción de carga en la base de datos.
 
 ### **Hardware**
 - Se probará en **GCP con Kubernetes** para escalado dinámico.
-- También se realizará una prueba **local en Docker** con múltiples instancias.
 
 ## **5. Elementos de Arquitectura Involucrados**
 - **Microservicio de Pedidos** (Maneja la creación y validación de pedidos).
 - **Base de Datos Postgres** (Almacena los pedidos y consulta disponibilidad de productos).
-- **Cola de Mensajería (RabbitMQ o Pub/Sub)** (Para procesamiento asíncrono de pedidos).
 
 ## **6. Esfuerzo Estimado**
 - **Tiempo total:** 2 semanas.
@@ -65,7 +62,6 @@ La capacidad del sistema para escalar horizontalmente agregando instancias del m
 # **Patrones de Arquitectura Asociados**
 
 1. **Microservicios** → Permite escalar cada servicio de manera independiente según la demanda.
-2. **Event-Driven Architecture** → Utiliza colas de mensajes para procesar pedidos de forma asíncrona.
 3. **Autoescalado Horizontal** → Permite que Kubernetes escale instancias del servicio de pedidos según la carga.
 
 **Asociación con el experimento:**
@@ -76,7 +72,6 @@ Estos patrones permitirán probar si el sistema responde correctamente a la carg
 # **Tácticas de Arquitectura Asociadas**
 
 1. **Balanceo de Carga** → Distribuye las solicitudes entre múltiples instancias.
-2. **Colas de Mensajería** → Procesa los pedidos de manera asíncrona para evitar bloqueos.
 
 ---
 
@@ -85,7 +80,6 @@ Estos patrones permitirán probar si el sistema responde correctamente a la carg
 | **Microservicio**  | **Propósito** | **Comportamiento** | **Tecnología** |
 | --- | --- | --- | --- |
 | **Gestor de ventas** | Procesar y validar pedidos en tiempo real. | Recibe solicitudes de clientes y almacena en base de datos. | Python (Flask) + PostgreSQL |
-| **Cola de Mensajes** | Procesar pedidos de manera asíncrona. | Publica los pedidos en una cola para procesamiento. | RabbitMQ o Pub/Sub |
 | **Gestor de Productos** | Verificar disponibilidad de productos. | Consulta el stock en base de datos y responde a pedidos. | Python (Flask) + PostgreSQL |
 
 ---
@@ -95,7 +89,6 @@ Estos patrones permitirán probar si el sistema responde correctamente a la carg
 | **Conector** | **Tecnología Asociada** | **Comportamiento Esperado** |
 | --- | --- | --- |
 | **API Gateway** | Google Cloud API Gateway | Dirigir tráfico a los microservicios de pedidos e inventarios. |
-| **Cola de Mensajes** | RabbitMQ o Pub/Sub | Enviar los pedidos a un worker para procesamiento. |
 | **Base de Datos** | PostgreSQL | Mantener la integridad y consistencia de los pedidos. |
 
 ---
@@ -108,7 +101,7 @@ Estos patrones permitirán probar si el sistema responde correctamente a la carg
 | **Plataforma de Despliegue: GCP (Kubernetes Engine)** | Permite autoescalado y balanceo de carga. |
 | **Base de Datos: PostgreSQL** | Maneja concurrencia y transacciones de manera eficiente. |
 | **Herramienta de Análisis: JMeter** | Pruebas de carga masivas y reportes de rendimiento. |
-| **Librerías y Frameworks:** | Flask, SQLAlchemy, Prometheus, Grafana. |
+| **Librerías y Frameworks:** | Flask, SQLAlchemy, Uptrace. |
 
 ---
 
@@ -118,9 +111,8 @@ Estos patrones permitirán probar si el sistema responde correctamente a la carg
 | --- | --- | --- |
 | Desarrollo del Microservicios de Ventas y Productos | Carlos Tiguaque | 20 horas |
 | Configuración de la base de datos | Juan Camilo Villada | 15 horas |
-| Implementación de la cola de mensajería | Lucía Colorado | 15 horas |
 | Pruebas de carga con JMeter | Juan Andrés Ardila | 10 horas |
 | Configuración de Kubernetes y autoescalado | Carlos Tiguaque y Juan Camilo Villada | 10 horas |
-| Monitoreo y métricas con Prometheus y Grafana | Lucía Colorado y Juan Andrés Ardila | 10 horas |
+| Monitoreo y métricas con Uptrace | Lucía Colorado y Juan Andrés Ardila | 10 horas |
 
 **Total estimado:** **80 horas** distribuidas en 4 personas.  
