@@ -11,3 +11,7 @@
 # Tácticas
 
 # Patrones
+
+## Patrón SOLID:
+
+Única responsabilidad: Cada componente tiene una labor sobre solo una parte de la aplicación. Por ejemplo el "Gestor de Clientes" tiene la responsabilidad de administrar las funciones propias de un cliente en la aplicación.
