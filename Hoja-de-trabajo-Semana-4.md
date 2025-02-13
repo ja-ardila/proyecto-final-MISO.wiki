@@ -84,9 +84,9 @@ Estos patrones permitirán probar si el sistema responde correctamente a la carg
 
 | **Microservicio**  | **Propósito** | **Comportamiento** | **Tecnología** |
 | --- | --- | --- | --- |
-| **Gestión de Pedidos** | Procesar y validar pedidos en tiempo real. | Recibe solicitudes de clientes y almacena en base de datos. | Python (Flask) + PostgreSQL |
+| **Gestor de ventas** | Procesar y validar pedidos en tiempo real. | Recibe solicitudes de clientes y almacena en base de datos. | Python (Flask) + PostgreSQL |
 | **Cola de Mensajes** | Procesar pedidos de manera asíncrona. | Publica los pedidos en una cola para procesamiento. | RabbitMQ o Pub/Sub |
-| **Gestión de Inventarios** | Verificar disponibilidad de productos. | Consulta el stock en base de datos y responde a pedidos. | Python (Flask) + PostgreSQL |
+| **Gestor de Productos** | Verificar disponibilidad de productos. | Consulta el stock en base de datos y responde a pedidos. | Python (Flask) + PostgreSQL |
 
 ---
 
