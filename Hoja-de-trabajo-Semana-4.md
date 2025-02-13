@@ -88,7 +88,7 @@ Estos patrones permitirán probar si el sistema responde correctamente a la carg
 
 | **Conector** | **Tecnología Asociada** | **Comportamiento Esperado** |
 | --- | --- | --- |
-| **API Gateway** | Google Cloud API Gateway | Dirigir tráfico a los microservicios de pedidos e inventarios. |
+| **API Gateway** | Google Cloud API Gateway | Dirigir tráfico a los microservicios de ventas y productos. |
 | **Base de Datos** | PostgreSQL | Mantener la integridad y consistencia de los pedidos. |
 
 ---
