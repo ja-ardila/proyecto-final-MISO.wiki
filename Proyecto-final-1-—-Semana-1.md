@@ -2,7 +2,7 @@
 
 ### Acta de Constitución del Proyecto
 
-[Plantilla-Acta-de-Constitucion.pdf](https://github.com/user-attachments/files/18547149/Plantilla-Acta-de-Constitucion.pdf)
+[Acta-de-Constitucion.pdf](https://github.com/user-attachments/files/18792472/Plantilla-Acta-de-Constitucion.pdf)
 
 ### Tablero de Actividades
 
