@@ -2,8 +2,9 @@
 
 
 
-## Modelo de Base de Datos
+## Modelo de Dominio
 
+![Trabajo_final-Dominio drawio (2)](https://github.com/user-attachments/assets/c2e40d2f-b00e-4ec7-af6a-bed3c74024ad)
 
 
 # Estilo
