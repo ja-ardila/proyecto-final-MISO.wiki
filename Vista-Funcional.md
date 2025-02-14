@@ -1,6 +1,6 @@
 # Modelo de Componentes
 
-![image](https://github.com/user-attachments/assets/bd2c1ae0-5fa3-4825-9195-0e7f0dffa2f1)
+![image](https://github.com/user-attachments/assets/b0b2cac6-44bf-41d1-aeb8-d94f46358712)
 
 ## Detalle microservicios
 
