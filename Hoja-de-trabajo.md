@@ -49,26 +49,21 @@
    - Se debe priorizar funcionalidades esenciales para el prototipo. Presupuesto estimado de mano de obra $100.000.000 de pesos colombianos.
 4. **Cumplimiento de normativas comerciales y tributarias:**  
    - Adaptación a las regulaciones de los 5 países donde opera CCP.  
-5. **Escalabilidad del sistema:**  
-   - El sistema debe soportar **mínimo 100 pedidos por minuto** con capacidad de escalar a **400 pedidos por minuto en picos de demanda.**  
 
 ---
 
 ## **3. Restricciones de Tecnología**
 1. **Integración con sistemas existentes:**  
    - El sistema debe integrar los módulos de inventario, compras y ventas.  
-2. **Disponibilidad y rendimiento:**  
-   - **Disponibilidad 99.9%**  
-   - Respuesta de consultas en menos de **2 segundos**.  
-3. **Seguridad:**  
+2. **Seguridad:**  
    - Autenticación mediante **OAuth 2.0** y cifrado de datos sensibles.  
-4. **Escalabilidad:**  
+3. **Escalabilidad:**  
    - La arquitectura debe permitir la escalabilidad horizontal para manejar carga variable.  
-5. **Tecnologías definidas:**
+4. **Tecnologías definidas:**
    - **Backend:** Python (Flask)
    - **Base de datos:** PostgreSQL
    - **Frontend web:** Angular
-   - **Aplicación móvil:** Kotlin y Java
+   - **Aplicación móvil:** Ionic y Angular
    - **Infraestructura:** Google Cloud
 
 ---
