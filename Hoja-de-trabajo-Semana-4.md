@@ -10,7 +10,7 @@
 
 ## Vista de información
 
-[Modelo de Información]()
+[Modelo de Información](https://github.com/ja-ardila/proyecto-final-MISO/wiki/Modelo-de-Informaci%C3%B3n)
 
 # **Diseño del Experimento: Prueba de Escalabilidad para el Procesamiento de Pedidos**
 
