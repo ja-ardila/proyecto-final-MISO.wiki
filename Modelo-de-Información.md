@@ -1,10 +1,11 @@
 # Modelo de Informacion
 
-
+![Trabajo_final-Informacion drawio](https://github.com/user-attachments/assets/ad4f646c-71c8-45f0-b9dd-a0ec55e37dce)
 
 ## Modelo de Dominio
 
-![Trabajo_final-Dominio drawio (2)](https://github.com/user-attachments/assets/c2e40d2f-b00e-4ec7-af6a-bed3c74024ad)
+![Trabajo_final-Dominio drawio (1)](https://github.com/user-attachments/assets/b40e2f1f-bdd4-4b94-8d25-d15cefb0e417)
+
 
 
 # Estilo
