@@ -5,7 +5,8 @@
 
 ## Refinamiento estrategia de pruebas
 
-[Estrategia de Pruebas Semana 4]()
+[Estrategia de Pruebas Semana 4](https://github.com/user-attachments/files/18815320/Estrategia.de.Pruebas.Semana.4.pdf)
+
 
 
 ## Plan de trabajo
