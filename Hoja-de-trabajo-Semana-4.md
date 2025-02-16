@@ -6,7 +6,7 @@
 
 ## Vista de despliegue
 
-[Modelo de Despliegue]()
+[Modelo de Despliegue](https://github.com/ja-ardila/proyecto-final-MISO/wiki/Vista-Despliegue)
 
 ## Vista de información
 
