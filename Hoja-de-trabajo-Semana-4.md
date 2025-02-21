@@ -14,4 +14,4 @@
 
 ## Diseño de Experimentos
 
-[Diseño de Experimentos](https://github.com/ja-ardila/proyecto-final-MISO/wiki/Dise%C3%B1o-de-Esperimentos)
+[Diseño de Experimentos](https://github.com/ja-ardila/proyecto-final-MISO/wiki/Dise%C3%B1o-de-Experimentos)
