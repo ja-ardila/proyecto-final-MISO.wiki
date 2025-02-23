@@ -12,6 +12,10 @@
 
 [Modelo de Información](https://github.com/ja-ardila/proyecto-final-MISO/wiki/Modelo-de-Informaci%C3%B3n)
 
+## Vista de concurrencia
+
+[Modelo de concurrencia](https://github.com/ja-ardila/proyecto-final-MISO/wiki/Modelo-de-Concurrencia)
+
 ## Diseño de Experimentos
 
 [Diseño de Experimentos](https://github.com/ja-ardila/proyecto-final-MISO/wiki/Dise%C3%B1o-de-EXperimentos)
