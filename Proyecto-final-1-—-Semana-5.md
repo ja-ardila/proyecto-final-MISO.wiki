@@ -5,7 +5,8 @@
 
 ## Refinamiento estrategia de pruebas
 
-[Estrategia de Pruebas Semana 5]()
+[Estrategia de Pruebas Semana 5](https://github.com/user-attachments/files/18934134/Estrategia.de.Pruebas.Semana.5.pdf)
+
 
 
 
