@@ -131,8 +131,8 @@ Medir el tiempo de respuesta de la API de consulta de pedidos bajo diferentes ni
 - Analizar el impacto del tamaño de la base de datos en la latencia de consulta.
 
 ## **3. Resultados Esperados**
-1. La API de consulta de pedidos debe responder en menos de 2 s en el 95% de los casos bajo carga normal.
-2. En carga máxima, el tiempo de respuesta no debe superar 2 segundos en el 99% de los casos.
+1. La API de consulta de pedidos debe responder en menos de 2 segundos en el 99% de los casos bajo carga normal.
+2. En carga máxima, el tiempo de respuesta no debe superar 2 segundos en el 95% de los casos.
 3. La tasa de error en las consultas no debe exceder el 0.5% en ningún escenario.
 
 ## **4. Recursos Requeridos**
