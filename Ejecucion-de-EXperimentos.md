@@ -9,6 +9,11 @@
 
 ## Experimento 1:
 
+### Ejecución:
+
+https://github.com/user-attachments/assets/7f9f9984-5ab8-4f24-b1bd-f2f8da431b20
+
+
 ## Experimento 2:
 
 ### Ejecución:
