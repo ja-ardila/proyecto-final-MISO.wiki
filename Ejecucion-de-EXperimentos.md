@@ -14,7 +14,8 @@
 https://github.com/user-attachments/assets/7f9f9984-5ab8-4f24-b1bd-f2f8da431b20
 
 ### Informe
-[Experimento 1.pptx](https://github.com/user-attachments/files/19044804/Experimento.1.pptx)
+[Experimento 1.pptx](https://github.com/user-attachments/files/19044813/Experimento.1.pptx)
+
 
 ## Experimento 2:
 
