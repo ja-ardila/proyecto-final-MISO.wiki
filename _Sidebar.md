@@ -12,7 +12,7 @@
 
 [Semana 6](Proyecto-final-1-—-Semana-6)
 
-[Semana 7]()
+[Semana 7](Proyecto-final-q---Semana-7)
 
 [Semana 8]()
 
