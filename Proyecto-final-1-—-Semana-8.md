@@ -25,3 +25,12 @@
 # Prototipos
 
 [Prototipos](https://github.com/ja-ardila/proyecto-final-MISO/wiki/Prototipos)
+
+
+
+
+***
+
+
+
+# Lecciones aprendidas
