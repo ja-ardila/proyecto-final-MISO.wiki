@@ -34,3 +34,5 @@
 
 
 # Lecciones aprendidas
+
+# Documentación técnica
