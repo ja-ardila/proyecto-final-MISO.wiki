@@ -11,6 +11,7 @@
 
 ## **2. Retos y Dificultades Encontradas**
 * ⚠️ **Tiempo en la definición de requerimientos**: Hubo iteraciones en historias de usuario que tomaron más tiempo del esperado.
+* ⚠️ **Decisiones de diseño**: Hubo desiciones de diseño que tuvieron que volver a ser formuladas varias veces hasta llegar a un diseño adecuado y acorde a los requisitos de CCP que se ajustaran a las visiones de los integrantes del grupo.
 * ⚠️ **Priorización de backlog**: Hubo cambios en la priorización de tareas a medida que se profundizaban las funcionalidades.
 * ⚠️ **Ajuste de Sprints**: Incluimos, luego de revisiones con el monitor, todos los requisitos para el MVP formulados en el enunciado del proyecto dentro de los 3 sprints.
 
