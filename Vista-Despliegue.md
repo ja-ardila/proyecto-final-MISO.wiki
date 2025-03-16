@@ -1,6 +1,7 @@
 # Modelo de despliegue
 
-![Diagrama de despliegue](https://github.com/user-attachments/assets/f3ae6c7c-a511-444d-9b62-25f98b0441c3)
+![Diagrama de despliegue](https://github.com/user-attachments/assets/a9b42eb2-4e3a-4cbf-a507-ed890760f25d)
+
 
 # Estilo
 En esta vista se puede apreciar el estilo de microservicios, cada uno de estos microservicios será desplegado en un contenedor de Google Cloud Run. Estos contenedores serán desplegados en la region _us-central1_ de Google Cloud Platform.
