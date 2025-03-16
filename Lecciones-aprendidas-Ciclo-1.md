@@ -10,10 +10,10 @@
 ---
 
 ## **2. Retos y Dificultades Encontradas**
-⚠ **Tiempo en la definición de requerimientos**: Hubo iteraciones en historias de usuario que tomaron más tiempo del esperado.  
-⚠ **Decisión de herramientas tecnológicas**: Algunas decisiones (ej. API Gateway en GCP) requirieron más investigación de la planeada.  
-⚠ **Priorización de backlog**: Hubo cambios en la priorización de tareas a medida que se profundizaban las funcionalidades.  
-⚠ **Experimento de escalabilidad sin caching**: Decidir eliminar Redis en la primera prueba llevó a ajustes en las pruebas de carga.  
+⚠️ **Tiempo en la definición de requerimientos**: Hubo iteraciones en historias de usuario que tomaron más tiempo del esperado.  
+⚠️ **Decisión de herramientas tecnológicas**: Algunas decisiones (ej. API Gateway en GCP) requirieron más investigación de la planeada.  
+⚠️ **Priorización de backlog**: Hubo cambios en la priorización de tareas a medida que se profundizaban las funcionalidades.  
+⚠️ **Experimento de escalabilidad sin caching**: Decidir eliminar Redis en la primera prueba llevó a ajustes en las pruebas de carga.  
 
 ---
 
