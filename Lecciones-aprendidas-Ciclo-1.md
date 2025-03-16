@@ -32,5 +32,3 @@
 🛠 **Monitoreo temprano en la infraestructura** para detectar posibles problemas de rendimiento.  
 
 ---
-
-📌 **Este documento ayudará a mejorar futuras iteraciones del proyecto.**
