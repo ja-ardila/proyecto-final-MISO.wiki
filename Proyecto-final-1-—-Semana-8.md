@@ -35,6 +35,8 @@
 
 # Lecciones aprendidas
 
+[Lecciones aprendidas](Lecciones-aprendidas-Ciclo-1)
+
 # Documentación técnica
 
 [Documentación técnica](https://github.com/ja-ardila/proyecto-final-MISO/wiki/Documentaci%C3%B3n-T%C3%A9cnica)
