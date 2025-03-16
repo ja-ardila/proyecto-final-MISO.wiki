@@ -1,10 +1,14 @@
 # **Lecciones Aprendidas - Primera Fase del Proyecto**
 
 ## **1. Logros y Aspectos Positivos**
-✅ **Definición clara de la arquitectura**: Se logró un diseño escalable con patrones bien definidos.  
+✅ **Definición clara de la arquitectura**: Se logró un diseño escalable con patrones bien definidos.
+
 ✅ **Pruebas y experimentos previos**: Identificamos cuellos de botella antes del desarrollo.
+
 ✅ **Prototipos en Figma**: Ayudaron a visualizar mejor los requerimientos y nos dan una base sólida para realizar las pantallas web y móviles.
+
 ✅ **Historias de usuario bien estructuradas**: Facilitó la planificación del backlog y sprints, así como la modelación de los mockups.
+
 ✅ **Buena comunicación en el equipo**: Se lograron acuerdos rápidos sobre cambios y ajustes y no se tuvieron contratiempos por falta de comunicación.
 
 ---
