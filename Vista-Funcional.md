@@ -1,10 +1,10 @@
 # Modelo de Componentes
 
-![image](https://github.com/user-attachments/assets/b0b2cac6-44bf-41d1-aeb8-d94f46358712)
+![image](https://github.com/user-attachments/assets/bc54109e-eb0c-45cb-a078-bf3569d2a181)
 
 ## Detalle microservicios
 
-![image](https://github.com/user-attachments/assets/1ff9e5fe-c1ea-4392-ba22-70a45b995cd9)
+![image](https://github.com/user-attachments/assets/be374967-14fe-4ff1-9894-b91d6f6dd5e2)
 
 # Estilo
 
