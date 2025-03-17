@@ -10,7 +10,8 @@
 
 # Guía de usuario móvil
 
-[Guia de usuario movil-vendedores.pdf](https://github.com/user-attachments/files/19276675/Guia.de.usuario.movil-vendedores.pdf)
+[Guia de usuario movil-vendedores.pdf](https://github.com/user-attachments/files/19277199/Guia.de.usuario.movil-vendedores.pdf)
+
 
 [Guia de usuario movil-clientes.pdf](https://github.com/user-attachments/files/19276677/Guia.de.usuario.movil-clientes.pdf)
 
