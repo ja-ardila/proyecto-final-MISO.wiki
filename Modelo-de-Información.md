@@ -4,7 +4,8 @@
 
 ## Modelo de Dominio
 
-![Trabajo_final-Dominio drawio (3)](https://github.com/user-attachments/assets/bad55e64-6129-45f3-872a-d6282bb49c0e)
+![Trabajo_final-Dominio drawio (4)](https://github.com/user-attachments/assets/153aca8b-5146-4025-8c27-aff05e4512e1)
+
 
 
 # Estilo
