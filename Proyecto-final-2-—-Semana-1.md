@@ -78,3 +78,7 @@ Ramas
 ## Velocity chart
 
 ## Value chart
+
+## Tablero del Proyecto
+
+[Tablero](https://uniandes-team-qxwnfgzj.atlassian.net/jira/software/c/projects/PFM/boards/2?assignee=712020%3A299ee6b1-6d0b-4da0-a4aa-db78c18d7f4b)
