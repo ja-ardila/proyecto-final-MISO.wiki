@@ -1,0 +1,74 @@
+# Configuración del ambiente de trabajo DevOps
+
+## Parametrización de integración continua / despliegue continuo
+
+En el proceso de integración y despliegue continuo del backend, se implementó GitHub Actions como herramienta de automatización. Para garantizar una gestión eficiente de la infraestructura y los microservicios, se definieron los siguientes pipelines:
+
+* Microservicios: Se estableció un pipeline individual para cada microservicio del proyecto, permitiendo su construcción y despliegue de manera independiente.
+
+* Bases de datos: Se creó un pipeline dedicado para la gestión y despliegue de las bases de datos, asegurando consistencia en su configuración y actualización.
+
+* API Gateway (NGINX): Se implementó un pipeline específico para la implementación y actualización del API Gateway, facilitando la administración del tráfico entre microservicios.
+
+* Orquestador: Se diseñó un pipeline con el propósito de coordinar y asegurar la ejecución secuencial de los diferentes pipelines, garantizando un despliegue ordenado y sin dependencias conflictivas.
+
+* Pruebas unitarias: Se configuró un pipeline para la ejecución automatizada de pruebas unitarias, con el objetivo de validar la calidad del código antes de su integración en el entorno de producción.
+
+* Eliminación de infraestructura: Se estableció un pipeline dedicado a la eliminación controlada de la infraestructura existente cuando fuese necesario, asegurando una limpieza adecuada de los recursos en la nube.
+
+Esta estrategia de automatización permitió optimizar el proceso de despliegue, reducir errores manuales y mejorar la eficiencia operativa en el desarrollo del proyecto.
+
+[Github Actions Backend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-backend/actions)
+
+***
+
+## Sprint Backlog y asignación por integrante
+
+[Sprint 1](https://uniandes-team-qxwnfgzj.atlassian.net/issues/PFM-279?jql=sprint%20%3D%2041%20AND%20project%20%3D%20PFM%20ORDER%20BY%20status%20ASC%2C%20summary%20ASC)
+
+***
+
+## Commits / pullrequest
+
+[Commits backend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-backend/commits/develop/)
+
+[Pullrequest backend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-backend/pulls?q=is%3Apr+is%3Aclosed)
+
+
+***
+
+## Flujo de trabajo y estrategia de versionamiento
+
+En el proyecto se utilizará gitflow:
+
+![image](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202411-Backend-Grupo24/assets/142246687/de16d77f-ddb3-4bc8-9c42-86b7e62a1deb)
+* https://es.slideshare.net/lioramilbaum/community-live-1
+
+  
+Ramas
+---
+  
+|Nombre rama   |Propósito   |
+|---|---|
+|Main   | Esta rama contiene el paquete de funcionalidades entregadas al cliente.   |
+|release/vX.X | Esta rama contiene el paquete de funcionalidades listas para ser entregadas al cliente, aquí se pueden realizar ajustes menores a la funcionalidad, pruebas o documentación de código.   |
+|develop   | En esta rama se integran los cambios desarrollados en cada feature. |
+|feature/id_historia | Cada rama feature contiene la implementación de una funcionalidad o historia de usuario. |
+
+***
+
+## Ejecución de pruebas
+
+[Pipeline pruebas unitarias backend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-backend/actions/workflows/test-coverage.yml)
+
+***
+
+# Evidencias de avance semanal
+
+## Burndown chart
+
+[Gráfica](https://uniandes-team-qxwnfgzj.atlassian.net/jira/software/c/projects/PFM/boards/2/reports/burndown-chart?sprint=41&estimate=field_customfield_10036)
+
+Velocity chart (5 puntos) 
+
+Value chart (5 puntos) 
