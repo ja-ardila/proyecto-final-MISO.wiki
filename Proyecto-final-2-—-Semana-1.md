@@ -20,6 +20,10 @@ Esta estrategia de automatización permitió optimizar el proceso de despliegue,
 
 [Github Actions Backend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-backend/actions)
 
+[GitHub Actions Frontend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-web/actions/)
+
+[GitHub Actions Móvil](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-movil/actions)
+
 ***
 
 ## Sprint Backlog y asignación por integrante
@@ -55,6 +59,8 @@ Ramas
 |develop   | En esta rama se integran los cambios desarrollados en cada feature. |
 |feature/id_historia | Cada rama feature contiene la implementación de una funcionalidad o historia de usuario. |
 
+* Al finalizar cada feature, el responsable de la HU realizará un pullrequest a la rama develop, el cual debe ser aprobado por al menos 1 integrante del equipo diferente al que realizó dicho pullrequest. El pullrequest podrá ser solicitado únicamente si el pipeline de pruebas unitarias finaliza de forma exitosa, cumpliendo el porcentaje de cobertura definido (80%).
+
 ***
 
 ## Ejecución de pruebas
@@ -69,6 +75,6 @@ Ramas
 
 [Gráfica](https://uniandes-team-qxwnfgzj.atlassian.net/jira/software/c/projects/PFM/boards/2/reports/burndown-chart?sprint=41&estimate=field_customfield_10036)
 
-Velocity chart (5 puntos) 
+## Velocity chart
 
-Value chart (5 puntos) 
+## Value chart
