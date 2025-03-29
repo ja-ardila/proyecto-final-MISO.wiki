@@ -36,9 +36,19 @@ Esta estrategia de automatización permitió optimizar el proceso de despliegue,
 
 ## Commits / pullrequest
 
-[Commits backend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-backend/commits/develop/)
+* [Commits Backend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-backend/commits/develop/)
 
-[Pullrequest backend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-backend/pulls?q=is%3Apr+is%3Aclosed)
+* [Commits Frontend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-web/commits/develop/)
+
+* [Commits Móvil](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-movil/commits/develop/)
+
+***
+
+* [Pullrequest Backend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-backend/pulls?q=is%3Apr+is%3Aclosed)
+
+* [Pullrequest Frontend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-web/pulls?q=is%3Apr+is%3Aclosed)
+
+* [Pullrequest Móvil](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-movil/pulls?q=is%3Apr+is%3Aclosed)
 
 
 ***
