@@ -2,7 +2,7 @@
 
 ## Parametrización de integración continua / despliegue continuo
 
-En el proceso de integración y despliegue continuo del backend, se implementó GitHub Actions como herramienta de automatización. Para garantizar una gestión eficiente de la infraestructura y los microservicios, se definieron los siguientes pipelines:
+En el proceso de integración y despliegue continuo, se implementó GitHub Actions como herramienta de automatización. Para garantizar una gestión eficiente de la infraestructura y los microservicios, se definieron los siguientes pipelines:
 
 * Microservicios: Se estableció un pipeline individual para cada microservicio del proyecto, permitiendo su construcción y despliegue de manera independiente.
 
@@ -15,6 +15,8 @@ En el proceso de integración y despliegue continuo del backend, se implementó 
 * Pruebas unitarias: Se configuró un pipeline para la ejecución automatizada de pruebas unitarias, con el objetivo de validar la calidad del código antes de su integración en el entorno de producción.
 
 * Eliminación de infraestructura: Se estableció un pipeline dedicado a la eliminación controlada de la infraestructura existente cuando fuese necesario, asegurando una limpieza adecuada de los recursos en la nube.
+
+* Frontend: Se configuró un pipeline que permite el despliegue del frontend, con el objetivo de desplegar de forma eficiente nla aplicación.
 
 Esta estrategia de automatización permitió optimizar el proceso de despliegue, reducir errores manuales y mejorar la eficiencia operativa en el desarrollo del proyecto.
 
