@@ -79,6 +79,8 @@ Ramas
 
 [Pipeline pruebas unitarias backend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-backend/actions/workflows/test-coverage.yml)
 
+[Documentación Postman](https://documenter.getpostman.com/view/30380766/2sB2cPjkEd)
+
 ***
 
 # Evidencias de avance semanal
