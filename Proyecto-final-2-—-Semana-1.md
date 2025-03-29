@@ -91,7 +91,11 @@ Ramas
 
 ## Velocity chart
 
+<img width="814" alt="image" src="https://github.com/user-attachments/assets/20f7d9f0-8b97-4ab3-97e9-aa004ddeebda" />
+
 ## Value chart
+
+<img width="814" alt="image" src="https://github.com/user-attachments/assets/32a415d9-47f1-472d-aad1-34acf5af3b39" />
 
 ## Tablero del Proyecto
 
