@@ -69,7 +69,18 @@ Ramas
 
 ## Releaseburndown chart 
 
+<img width="1169" alt="image" src="https://github.com/user-attachments/assets/f875ebfe-d22f-47a8-a4aa-3f2ec2d2df08" />
+
 ## Codecoverage chart
+
+### Backend
+
+<img width="821" alt="image" src="https://github.com/user-attachments/assets/75b565f7-e36a-4126-b3b9-35a1a36d9a82" />
+
+<img width="866" alt="image" src="https://github.com/user-attachments/assets/90d65ccb-c49e-4486-8fbf-10ad7c03491d" />
+
+<img width="842" alt="image" src="https://github.com/user-attachments/assets/20404f94-4738-4193-8131-824508903cb8" />
+
 
 ## Retrospectiva
 
