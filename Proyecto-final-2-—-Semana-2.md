@@ -47,6 +47,8 @@ Ramas
 
 [Pipeline pruebas unitarias frontend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-web/actions/workflows/test-coverage.yml)
 
+[Pipeline pruebas unitarias móvil](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-movil/actions/workflows/test-coverage.yml)
+
 [Documentación Postman](https://documenter.getpostman.com/view/30380766/2sB2cPjkEd)
 
 ***
