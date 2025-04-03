@@ -2,11 +2,11 @@
 
 ## Commits / pullrequest
 
-* [Commits Backend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-backend/commits/develop/)
+* [Commits Backend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-backend/commits/main/)
 
-* [Commits Frontend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-web/commits/develop/)
+* [Commits Frontend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-web/commits/main/)
 
-* [Commits Móvil](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-movil/commits/develop/)
+* [Commits Móvil](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-movil/commits/main/)
 
 ***
 
