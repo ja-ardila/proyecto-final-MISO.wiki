@@ -89,6 +89,8 @@ Ramas
 
 ## Retrospectiva
 
+[Estrella de mar](https://miro.com/app/board/uXjVIGy2JyU=/)
+
 # Historias de usuario detalladas del Sprint 2
 
 [Detalle de las historias de usuario del Spint 2](https://uniandes-team-qxwnfgzj.atlassian.net/issues/PFM-136?jql=project%20%3D%20PFM%20AND%20sprint%20%3D%2042%20ORDER%20BY%20status%20ASC%2C%20summary%20ASC)
