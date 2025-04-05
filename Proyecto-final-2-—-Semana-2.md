@@ -77,15 +77,15 @@ Ramas
 
 ### Backend
 
-<img width="821" alt="image" src="https://github.com/user-attachments/assets/75b565f7-e36a-4126-b3b9-35a1a36d9a82" />
+<img width="881" alt="image" src="https://github.com/user-attachments/assets/719251b4-deb1-4526-8995-99dd52325830" />
 
-<img width="866" alt="image" src="https://github.com/user-attachments/assets/90d65ccb-c49e-4486-8fbf-10ad7c03491d" />
+<img width="881" alt="image" src="https://github.com/user-attachments/assets/ac591306-c80f-4f9c-96b1-8cf61a902926" />
 
-<img width="842" alt="image" src="https://github.com/user-attachments/assets/20404f94-4738-4193-8131-824508903cb8" />
+<img width="881" alt="image" src="https://github.com/user-attachments/assets/c2403b2c-3cf6-4a34-b367-4876592cf40f" />
 
 ### Frontend
 
-<img width="1915" alt="image" src="https://github.com/user-attachments/assets/4ec90c0e-14ba-4c2f-bfe2-fc6a7c17f6a0" />
+<img width="1911" alt="image" src="https://github.com/user-attachments/assets/9bb29736-6cc0-49e1-8141-9bf3cec1f88d" />
 
 ## Retrospectiva
 
