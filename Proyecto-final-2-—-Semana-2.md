@@ -59,7 +59,7 @@ Ramas
 
 [Gráfica](https://uniandes-team-qxwnfgzj.atlassian.net/jira/software/c/projects/PFM/boards/2/reports/burndown-chart?sprint=41&estimate=field_customfield_10036)
 
-
+<img width="1504" alt="image" src="https://github.com/user-attachments/assets/c6965f9d-5c65-4154-ae8f-48fdf7a7485e" />
 
 ## Velocity chart
 
