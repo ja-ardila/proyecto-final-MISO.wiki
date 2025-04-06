@@ -4,17 +4,17 @@
 
 * [Commits Backend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-backend/commits/main/)
 
-* [Commits Frontend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-web/commits/main/)
+* [Commits Frontend Web](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-web/commits/main/)
 
-* [Commits Móvil](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-movil/commits/main/)
+* [Commits Frontend Móvil](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-movil/commits/main/)
 
 ***
 
 * [Pullrequest Backend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-backend/pulls?q=is%3Apr+is%3Aclosed)
 
-* [Pullrequest Frontend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-web/pulls?q=is%3Apr+is%3Aclosed)
+* [Pullrequest Frontend Web](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-web/pulls?q=is%3Apr+is%3Aclosed)
 
-* [Pullrequest Móvil](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-movil/pulls?q=is%3Apr+is%3Aclosed)
+* [Pullrequest Frontend Móvil](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-movil/pulls?q=is%3Apr+is%3Aclosed)
 
 
 ***
@@ -45,9 +45,9 @@ Ramas
 
 [Pipeline pruebas unitarias backend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-backend/actions/workflows/test-coverage.yml)
 
-[Pipeline pruebas unitarias frontend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-web/actions/workflows/test-coverage.yml)
+[Pipeline pruebas unitarias frontend web](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-web/actions/workflows/test-coverage.yml)
 
-[Pipeline pruebas unitarias móvil](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-movil/actions/workflows/test-coverage.yml)
+[Pipeline pruebas unitarias frontend móvil](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-movil/actions/workflows/test-coverage.yml)
 
 [Pruebas E2E](https://uniandes-my.sharepoint.com/:v:/g/personal/m_colorado_uniandes_edu_co/ETUWYWeuas1Kk9W3IHSJjIcBmpzxOtY2woI8eNBbC2aLVg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=C771Nc)
 
@@ -85,11 +85,11 @@ Ramas
 
 <img width="881" alt="image" src="https://github.com/user-attachments/assets/c2403b2c-3cf6-4a34-b367-4876592cf40f" />
 
-### Frontend
+### Frontend Web
 
 <img width="1911" alt="image" src="https://github.com/user-attachments/assets/9bb29736-6cc0-49e1-8141-9bf3cec1f88d" />
 
-### Móvil
+### Frontend Móvil
 
 <img width="1917" alt="image" src="https://github.com/user-attachments/assets/73567d82-a242-452c-863a-9026d20f606f" />
 
