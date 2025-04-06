@@ -97,6 +97,8 @@ Ramas
 
 [Estrella de mar](https://miro.com/app/board/uXjVIGy2JyU=/)
 
+<img width="1199" alt="image" src="https://github.com/user-attachments/assets/8f0262d5-09c4-4bf5-a62d-ad95969e3042" />
+
 # Historias de usuario detalladas del Sprint 2
 
 [Detalle de las historias de usuario del Spint 2](https://uniandes-team-qxwnfgzj.atlassian.net/issues/PFM-136?jql=project%20%3D%20PFM%20AND%20sprint%20%3D%2042%20ORDER%20BY%20status%20ASC%2C%20summary%20ASC)
