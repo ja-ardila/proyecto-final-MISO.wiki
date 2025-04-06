@@ -49,6 +49,8 @@ Ramas
 
 [Pipeline pruebas unitarias móvil](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-movil/actions/workflows/test-coverage.yml)
 
+[Pruebas E2E](https://uniandes-my.sharepoint.com/:v:/g/personal/m_colorado_uniandes_edu_co/ETUWYWeuas1Kk9W3IHSJjIcBmpzxOtY2woI8eNBbC2aLVg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=C771Nc)
+
 [Documentación Postman](https://documenter.getpostman.com/view/30380766/2sB2cPjkEd)
 
 ***
