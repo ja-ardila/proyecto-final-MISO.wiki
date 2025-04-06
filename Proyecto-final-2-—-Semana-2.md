@@ -87,6 +87,10 @@ Ramas
 
 <img width="1911" alt="image" src="https://github.com/user-attachments/assets/9bb29736-6cc0-49e1-8141-9bf3cec1f88d" />
 
+### Móvil
+
+<img width="1917" alt="image" src="https://github.com/user-attachments/assets/73567d82-a242-452c-863a-9026d20f606f" />
+
 ## Retrospectiva
 
 [Estrella de mar](https://miro.com/app/board/uXjVIGy2JyU=/)
