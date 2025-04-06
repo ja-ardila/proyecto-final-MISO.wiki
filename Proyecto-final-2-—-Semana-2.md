@@ -23,7 +23,8 @@
 
 En el proyecto se utilizará gitflow:
 
-![image](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202411-Backend-Grupo24/assets/142246687/de16d77f-ddb3-4bc8-9c42-86b7e62a1deb)
+<img width="553" alt="image" src="https://github.com/user-attachments/assets/0e214c8e-ac5e-4617-9e09-4a66591c33ca" />
+
 * https://es.slideshare.net/lioramilbaum/community-live-1
 
   
