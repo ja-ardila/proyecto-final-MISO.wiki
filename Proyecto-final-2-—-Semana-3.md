@@ -93,14 +93,17 @@ Ramas
 
 [Gráfica](https://uniandes-team-qxwnfgzj.atlassian.net/jira/software/c/projects/PFM/boards/2/reports/burndown-chart?sprint=42&estimate=field_customfield_10036)
 
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/8d788eef-4d06-4e3e-b5a8-67ffb9d1b549" />
+
+
 
 ## Velocity chart
 
-<img width="1280" alt="image" src="https://github.com/user-attachments/assets/a94e1854-6023-4976-b5c0-bb54367b1ae3" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/750284a9-0e1a-47be-bb57-333f89cc687d" />
 
 ## Value chart
 
-<img width="1280" alt="image" src="https://github.com/user-attachments/assets/5cb20961-ab08-4b6b-926e-b505cb1a5613" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/4d143f5c-3e20-4266-833a-ee8ef5750475" />
 
 ## Tablero del Proyecto
 
