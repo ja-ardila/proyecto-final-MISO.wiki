@@ -99,7 +99,7 @@ Ramas
 
 ## Velocity chart
 
-<img width="1280" alt="image" src="https://github.com/user-attachments/assets/750284a9-0e1a-47be-bb57-333f89cc687d" />
+![image](https://github.com/user-attachments/assets/989820cf-5139-404c-8e23-0f2dd4280370)
 
 ## Value chart
 
