@@ -1,0 +1,99 @@
+# Evidencias de avance DevOps
+
+## Commits / pullrequest
+
+* [Commits Backend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-backend/commits/main/)
+
+* [Commits Frontend Web](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-web/commits/main/)
+
+* [Commits Frontend Móvil](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-movil/commits/main/)
+
+***
+
+* [Pullrequest Backend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-backend/pulls?q=is%3Apr+is%3Aclosed)
+
+* [Pullrequest Frontend Web](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-web/pulls?q=is%3Apr+is%3Aclosed)
+
+* [Pullrequest Frontend Móvil](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-movil/pulls?q=is%3Apr+is%3Aclosed)
+
+
+***
+
+## Flujo de trabajo y estrategia de versionamiento
+
+En el proyecto se utilizará gitflow:
+
+<img width="553" alt="image" src="https://github.com/user-attachments/assets/0e214c8e-ac5e-4617-9e09-4a66591c33ca" />
+
+* https://es.slideshare.net/lioramilbaum/community-live-1
+
+  
+Ramas
+---
+  
+|Nombre rama   |Propósito   |
+|---|---|
+|Main   | Esta rama contiene el paquete de funcionalidades entregadas al cliente.   |
+|release/vX.X | Esta rama contiene el paquete de funcionalidades listas para ser entregadas al cliente, aquí se pueden realizar ajustes menores a la funcionalidad, pruebas o documentación de código.   |
+|develop   | En esta rama se integran los cambios desarrollados en cada feature. |
+|feature/id_historia | Cada rama feature contiene la implementación de una funcionalidad o historia de usuario. |
+
+* Al finalizar cada feature, el responsable de la HU realizará un pullrequest a la rama develop, el cual debe ser aprobado por al menos 1 integrante del equipo diferente al que realizó dicho pullrequest. El pullrequest podrá ser solicitado únicamente si el pipeline de pruebas unitarias finaliza de forma exitosa, cumpliendo el porcentaje de cobertura definido (80%).
+
+***
+
+## Ejecución de pruebas
+
+[Pipeline pruebas unitarias backend](https://github.com/MISO-GRUPO19/proyecto-final-MISO-backend/actions/workflows/test-coverage.yml)
+
+[Pipeline pruebas unitarias frontend web](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-web/actions/workflows/test-coverage.yml)
+
+[Pipeline pruebas unitarias frontend móvil](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-movil/actions/workflows/test-coverage.yml)
+
+[Pruebas E2E]
+
+[Pruebas de Carga](https://uniandes-my.sharepoint.com/:v:/g/personal/m_colorado_uniandes_edu_co/EQDPWBFZ8yBIsbhZhlE1BZ8B8OKPz8tkD1eJAedYda2m-Q)
+
+[Documentación Postman](https://documenter.getpostman.com/view/30380766/2sB2cPjkEd)
+
+***
+
+# Evidencias de cierre sprint
+
+## Burndown chart
+
+[Gráfica]()
+
+
+## Velocity chart
+
+
+## Value chart
+
+
+## Releaseburndown chart 
+
+
+## Codecoverage chart
+
+### Backend
+
+
+### Frontend Web
+
+
+### Frontend Móvil
+
+
+## Retrospectiva
+
+[Estrella de mar]()
+
+
+# Historias de usuario detalladas del Sprint 3
+
+[Detalle de las historias de usuario del Spint 3]()
+
+# Tablero del Proyecto
+
+[Tablero](https://uniandes-team-qxwnfgzj.atlassian.net/jira/software/c/projects/PFM/boards/2?assignee=712020%3A299ee6b1-6d0b-4da0-a4aa-db78c18d7f4b)
