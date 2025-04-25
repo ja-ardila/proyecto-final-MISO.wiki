@@ -56,6 +56,8 @@ Ramas
 
 [Documentación Postman](https://documenter.getpostman.com/view/30380766/2sB2cPjkEd)
 
+[Pruebas de accesibilidad web](Pruebas-de-accesibilidad-web)
+
 ***
 
 # Evidencias de cierre sprint
