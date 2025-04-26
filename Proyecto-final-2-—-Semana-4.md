@@ -50,7 +50,7 @@ Ramas
 
 [Pipeline pruebas unitarias frontend móvil](https://github.com/MISO-GRUPO19/proyecto-final-MISO-frontend-movil/actions/workflows/test-coverage.yml)
 
-[Pruebas E2E]
+[Pruebas E2E](https://uniandes-my.sharepoint.com/:v:/g/personal/m_colorado_uniandes_edu_co/ERaPs4kMG-VGtGRIyMji_OIBteQOujJs0f8eLH3ccxvzBA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=wysctf)
 
 [Pruebas de Carga](https://uniandes-my.sharepoint.com/:v:/g/personal/m_colorado_uniandes_edu_co/EQDPWBFZ8yBIsbhZhlE1BZ8B8OKPz8tkD1eJAedYda2m-Q)
 
@@ -64,22 +64,35 @@ Ramas
 
 ## Burndown chart
 
-[Gráfica]()
+[Gráfica](https://uniandes-team-qxwnfgzj.atlassian.net/jira/software/c/projects/PFM/boards/2/reports/burndown-chart?sprint=42&estimate=field_customfield_10036)
 
+<img width="1500" alt="image" src="https://github.com/user-attachments/assets/3267345d-9479-4f20-bfd3-f7338fc7fdcc" />
 
 ## Velocity chart
+
+<img width="1500" alt="image" src="https://github.com/user-attachments/assets/3ccf8e18-05d5-461e-a06b-1d6f14d8f5b5" />
 
 
 ## Value chart
 
+<img width="1500" alt="image" src="https://github.com/user-attachments/assets/af79b625-09b5-4dd2-819b-1d5104dc5fdd" />
+
 
 ## Releaseburndown chart 
 
+<img width="1500" alt="image" src="https://github.com/user-attachments/assets/004e73e1-b1bc-47ec-ad4c-863ff834c5d8" />
 
 ## Codecoverage chart
 
 ### Backend
 
+<img width="1500" alt="image" src="https://github.com/user-attachments/assets/6a855d13-6d48-465b-b50c-c8d3216c8ad3" />
+
+<img width="1500" alt="image" src="https://github.com/user-attachments/assets/a0d5f2a4-3538-4edd-950f-b49d40aaff74" />
+
+<img width="1500" alt="image" src="https://github.com/user-attachments/assets/d9b21a76-a2c9-4db3-a2cf-f1881c6ac8f9" />
+
+<img width="1500" alt="image" src="https://github.com/user-attachments/assets/b76ab3a3-86c9-4bee-9980-6e418c18ec16" />
 
 ### Frontend Web
 
@@ -89,7 +102,7 @@ Ramas
 
 ## Retrospectiva
 
-[Estrella de mar]()
+[Estrella de mar](https://miro.com/app/board/uXjVI_SuCwI=/)
 
 
 # Historias de usuario detalladas del Sprint 3
