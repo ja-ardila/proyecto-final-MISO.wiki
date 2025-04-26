@@ -58,6 +58,8 @@ Ramas
 
 [Pruebas de accesibilidad web](Pruebas-de-accesibilidad-web)
 
+[Archivo pruebas rendimiento Lighthouse](https://github.com/user-attachments/files/19925336/localhost_4200-20250424T192922.json)
+
 ***
 
 # Evidencias de cierre sprint
