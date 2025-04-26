@@ -96,6 +96,8 @@ Ramas
 
 <img width="1500" alt="image" src="https://github.com/user-attachments/assets/b76ab3a3-86c9-4bee-9980-6e418c18ec16" />
 
+<img width="1500" alt="image" src="https://github.com/user-attachments/assets/e67f7d77-b558-4735-8cd5-f54d9574ece4" />
+
 ### Frontend Web
 
 <img width="1500" alt="image" src="https://github.com/user-attachments/assets/1a72f47e-52ef-4242-8c4b-b20996fa37ec" />
@@ -115,7 +117,7 @@ Ramas
 
 # Historias de usuario detalladas del Sprint 3
 
-[Detalle de las historias de usuario del Spint 3]()
+[Detalle de las historias de usuario del Spint 3](https://uniandes-team-qxwnfgzj.atlassian.net/issues/PFM-134?jql=project%20%3D%20PFM%20AND%20sprint%20%3D%2043%20AND%20type%20%3D%20Story%20ORDER%20BY%20status%20ASC%2C%20summary%20ASC)
 
 # Tablero del Proyecto
 
