@@ -96,8 +96,12 @@ Ramas
 
 ### Frontend Web
 
+<img width="1500" alt="image" src="https://github.com/user-attachments/assets/1a72f47e-52ef-4242-8c4b-b20996fa37ec" />
+
 
 ### Frontend Móvil
+
+<img width="1500" alt="image" src="https://github.com/user-attachments/assets/7127123a-869d-4344-9dd2-03c277831703" />
 
 
 ## Retrospectiva
