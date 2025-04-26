@@ -110,6 +110,8 @@ Ramas
 
 [Estrella de mar](https://miro.com/app/board/uXjVI_SuCwI=/)
 
+<img width="1500" alt="Captura de pantalla 2025-04-26 a la(s) 5 12 31 p m" src="https://github.com/user-attachments/assets/f857090d-4995-45d9-be04-619ae268799b" />
+
 
 # Historias de usuario detalladas del Sprint 3
 
