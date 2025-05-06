@@ -28,7 +28,7 @@
 
 [Semana 5](Proyecto-final-2-—-Semana-5)
 
-[Semana 6]()
+[Semana 6](Proyecto-final-2-—-Semana-6)
 
 [Semana 7]()
 
