@@ -87,6 +87,8 @@ Ramas
 
 [Pruebas E2E]()
 
+[Pruebas de carga](https://uniandes-my.sharepoint.com/:v:/g/personal/m_colorado_uniandes_edu_co/EWDmXzTdhVdJnVePmArPtTkBsdjUz4eC5P7piqG9frgH6Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8FpBhx)
+
 ***
 
 # Evidencias de avance semanal
@@ -98,9 +100,11 @@ Ramas
 
 ## Velocity chart
 
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/afd42277-4d08-4072-b2a5-28b4f08a5b98" />
 
 ## Value chart
 
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/f656cfa3-22a1-4dae-bec9-988bb594fa2a" />
 
 ## Tablero del Proyecto
 
