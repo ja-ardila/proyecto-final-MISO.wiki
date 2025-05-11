@@ -85,7 +85,7 @@ Ramas
 
 [Documentación Postman](https://documenter.getpostman.com/view/30380766/2sB2cPjkEd)
 
-[Pruebas E2E]()
+[Pruebas E2E](https://uniandes-my.sharepoint.com/:v:/g/personal/m_colorado_uniandes_edu_co/Ec0Xn-4EBfRKg5kYk8eES0gBOfe8Vvl064q32Erl5jjzXQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=gXI83B)
 
 [Pruebas de carga](https://uniandes-my.sharepoint.com/:v:/g/personal/m_colorado_uniandes_edu_co/EWDmXzTdhVdJnVePmArPtTkBsdjUz4eC5P7piqG9frgH6Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8FpBhx)
 
@@ -97,14 +97,16 @@ Ramas
 
 [Gráfica](https://uniandes-team-qxwnfgzj.atlassian.net/jira/software/c/projects/PFM/boards/2/reports/burndown-chart?sprint=43&estimate=field_customfield_10036)
 
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/f02efd0d-df76-4edb-b0f0-1f525c247218" />
+
 
 ## Velocity chart
 
-<img width="1200" alt="image" src="https://github.com/user-attachments/assets/afd42277-4d08-4072-b2a5-28b4f08a5b98" />
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/da2f9b2b-4832-4613-941f-0ebf7e3fd1fc" />
 
 ## Value chart
 
-<img width="1200" alt="image" src="https://github.com/user-attachments/assets/f656cfa3-22a1-4dae-bec9-988bb594fa2a" />
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/fe78a34a-ea7e-4f5f-b629-824e3d7b27fc" />
 
 ## Tablero del Proyecto
 
