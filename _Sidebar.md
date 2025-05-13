@@ -30,6 +30,6 @@
 
 [Semana 6](Proyecto-final-2-—-Semana-6)
 
-[Semana 7]()
+[Semana 7](Proyecto-final-2-—-Semana-7)
 
 [Semana 8]()
