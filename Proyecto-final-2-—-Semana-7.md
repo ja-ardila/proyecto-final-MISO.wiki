@@ -96,6 +96,8 @@ Ramas
 
 ## Documentación técnica del producto
 
+[Documentación Técnica de proyecto CCP](https://github.com/user-attachments/files/20235608/Documentacion.Tecnica.de.proyecto.CCP.pdf)
+
 ## Instructivo de usuario para el uso del producto
 
 # Tablero del Proyecto
