@@ -85,17 +85,17 @@ Ramas
 
 ### Backend
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/899f84f3-5905-4787-95b4-6c24e88a35d2" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/268f6b7f-b413-413e-b585-61a103e0db04" />
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/b4f4cd23-0060-4d81-8218-606107f4eaaf" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/450d95b3-dd83-4981-9aaa-63aa5186a7ce" />
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/11ad1c6c-61d8-4e65-9be0-718f8d58380d" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/ef20b3d3-1c40-416f-b653-99f532f3c8a5" />
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/c1532f94-3b9f-4280-9553-83611413c2c3" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/a63330ad-0f56-409a-b1fb-bd1d53846f3f" />
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/c20f2b3a-23ec-41bb-a105-a0f2a87fbd3b" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/3e5efb65-f317-4325-8723-28285a3bc06f" />
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/2f5a5b2e-00aa-4769-88ca-c726b8f7b959" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/d8b9ce6a-31a1-40e7-b6ee-b2f53777ebb1" />
 
 ### Frontend Web
 
