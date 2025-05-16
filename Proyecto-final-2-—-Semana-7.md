@@ -71,14 +71,15 @@ Ramas
 
 ## Velocity chart
 
-
+<img width="1285" alt="Captura de pantalla 2025-05-15 a la(s) 6 55 16 p m" src="https://github.com/user-attachments/assets/5d7b41e7-2cc6-442b-927c-531715eb717c" />
 
 ## Value chart
 
-
+<img width="1284" alt="Captura de pantalla 2025-05-15 a la(s) 6 58 20 p m" src="https://github.com/user-attachments/assets/7e1b9e8e-6def-4731-83cd-8c1cd7c31301" />
 
 ## Releaseburndown chart 
 
+<img width="1285" alt="Captura de pantalla 2025-05-15 a la(s) 6 59 21 p m" src="https://github.com/user-attachments/assets/f31c8170-8866-4dd8-89d9-4ad2b281a63a" />
 
 ## Codecoverage chart
 
@@ -90,7 +91,7 @@ Ramas
 
 ## Retrospectiva
 
-[Estrella de mar](https://miro.com/app/board/uXjVI_SuCwI=/)
+[Estrella de mar](https://miro.com/app/board/uXjVI0ojSB8=/)
 
 # Documentación del producto final
 
