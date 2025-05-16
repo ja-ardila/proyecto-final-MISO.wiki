@@ -66,7 +66,7 @@ Ramas
 
 ## Burndown chart
 
-[Gráfica](https://uniandes-team-qxwnfgzj.atlassian.net/jira/software/c/projects/PFM/boards/2/reports/burndown-chart?sprint=42&estimate=field_customfield_10036)
+[Gráfica](https://uniandes-team-qxwnfgzj.atlassian.net/jira/software/c/projects/PFM/boards/2/reports/burndown-chart?sprint=43&estimate=field_customfield_10036)
 
 
 ## Velocity chart
