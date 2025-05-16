@@ -85,6 +85,18 @@ Ramas
 
 ### Backend
 
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/899f84f3-5905-4787-95b4-6c24e88a35d2" />
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/b4f4cd23-0060-4d81-8218-606107f4eaaf" />
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/11ad1c6c-61d8-4e65-9be0-718f8d58380d" />
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/c1532f94-3b9f-4280-9553-83611413c2c3" />
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/c20f2b3a-23ec-41bb-a105-a0f2a87fbd3b" />
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/2f5a5b2e-00aa-4769-88ca-c726b8f7b959" />
+
 ### Frontend Web
 
 ### Frontend Móvil
