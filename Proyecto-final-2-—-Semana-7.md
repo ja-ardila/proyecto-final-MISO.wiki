@@ -52,7 +52,7 @@ Ramas
 
 [Pruebas E2E](https://uniandes-my.sharepoint.com/:v:/g/personal/m_colorado_uniandes_edu_co/EdOLAUC8z5VIl_EohsvMuysBXIEynrbq6A1fOsVIUqvnGw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=5FPtBf)
 
-[Pruebas de Carga](https://uniandes-my.sharepoint.com/:v:/g/personal/m_colorado_uniandes_edu_co/EQDPWBFZ8yBIsbhZhlE1BZ8B8OKPz8tkD1eJAedYda2m-Q)
+[Pruebas de carga](https://uniandes-my.sharepoint.com/:v:/g/personal/m_colorado_uniandes_edu_co/EWDmXzTdhVdJnVePmArPtTkBsdjUz4eC5P7piqG9frgH6Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8FpBhx)
 
 [Documentación Postman](https://documenter.getpostman.com/view/30380766/2sB2cPjkEd)
 
