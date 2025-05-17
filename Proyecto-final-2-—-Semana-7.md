@@ -106,6 +106,9 @@ Ramas
 
 [Estrella de mar](https://miro.com/app/board/uXjVI0ojSB8=/)
 
+<img width="1171" alt="image" src="https://github.com/user-attachments/assets/d080c683-c0ba-4301-8c7e-cba69683e042" />
+
+
 # Documentación del producto final
 
 ## Documentación técnica del producto
