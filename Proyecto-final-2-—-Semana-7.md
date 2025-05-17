@@ -56,7 +56,7 @@ Ramas
 
 [Documentación Postman](https://documenter.getpostman.com/view/30380766/2sB2cPjkEd)
 
-[Pruebas de accesibilidad web](Pruebas-de-accesibilidad-web)
+[Pruebas de accesibilidad web](https://github.com/ja-ardila/proyecto-final-MISO/wiki/Pruebas-de-accesibilidad-web)
 
 [Archivo pruebas rendimiento Lighthouse](https://github.com/user-attachments/files/19925336/localhost_4200-20250424T192922.json)
 
@@ -68,6 +68,7 @@ Ramas
 
 [Gráfica](https://uniandes-team-qxwnfgzj.atlassian.net/jira/software/c/projects/PFM/boards/2/reports/burndown-chart?sprint=43&estimate=field_customfield_10036)
 
+<img width="1615" alt="image" src="https://github.com/user-attachments/assets/5d927cf9-f778-4e7b-9a7d-1067985f607a" />
 
 ## Velocity chart
 
