@@ -120,6 +120,13 @@ Ramas
 
 ## Instructivo de usuario para el uso del producto
 
+[Guia de usuario web](https://github.com/user-attachments/files/20275063/Guia.de.usuario.web.pdf)
+
+[Guia de usuario movil-clientes](https://github.com/user-attachments/files/20275061/Guia.de.usuario.movil-clientes.pdf)
+
+[Guia de usuario movil-vendedores](https://github.com/user-attachments/files/20275062/Guia.de.usuario.movil-vendedores.pdf)
+
+
 # Tablero del Proyecto
 
 [Tablero](https://uniandes-team-qxwnfgzj.atlassian.net/jira/software/c/projects/PFM/boards/2)
