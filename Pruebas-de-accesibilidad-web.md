@@ -41,3 +41,11 @@ Se utilizó la herramienta Axe DevTools para ver la accesibilidad de la página 
 ### Búsqueda de producto
 
 ![Búsqueda producto](https://github.com/user-attachments/assets/a842238a-f2b2-4ccf-917e-7fd5f2f90854)
+
+### Generación de rutas de entrega
+
+![Generación rutas de entrega](https://github.com/user-attachments/assets/825363ad-6eb2-40b9-a751-1a819e4f16f4)
+
+### Creación plan de ventas
+
+![Creación de metas](https://github.com/user-attachments/assets/c52b8014-9269-43db-92de-ddc26394600d)
