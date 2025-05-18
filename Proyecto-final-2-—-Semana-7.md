@@ -58,7 +58,8 @@ Ramas
 
 [Pruebas de accesibilidad web](https://github.com/ja-ardila/proyecto-final-MISO/wiki/Pruebas-de-accesibilidad-web)
 
-[Archivo pruebas rendimiento Lighthouse](https://github.com/user-attachments/files/19925336/localhost_4200-20250424T192922.json)
+[Archivo pruebas rendimiento Lighthouse](https://github.com/user-attachments/files/20275106/localhost_4200-20250518T163703.json)
+
 
 ***
 
