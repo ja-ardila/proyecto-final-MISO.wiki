@@ -103,8 +103,9 @@ Ramas
 
 <img width="1916" alt="image" src="https://github.com/user-attachments/assets/8d8449d5-20f7-4443-9ff9-886c226edf3f" />
 
-
 ### Frontend Móvil
+
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/d8baecf2-487c-489a-a914-45564484c65a" />
 
 ## Retrospectiva
 
