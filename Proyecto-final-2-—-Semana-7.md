@@ -100,6 +100,9 @@ Ramas
 
 ### Frontend Web
 
+<img width="1916" alt="image" src="https://github.com/user-attachments/assets/8d8449d5-20f7-4443-9ff9-886c226edf3f" />
+
+
 ### Frontend Móvil
 
 ## Retrospectiva
